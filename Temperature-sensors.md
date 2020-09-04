@@ -1,5 +1,3 @@
-# Temperature sensors
-
 Both digital and analog sensors are supported, but only digital sensor input can support multiple sensors.
 
 ## Digital
