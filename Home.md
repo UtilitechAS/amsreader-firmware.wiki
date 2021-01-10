@@ -1,1 +1,1 @@
-Under construction
+This Wiki has a quick description of the configuration found in the web interface. More information will be added as needed, please feel free to contact me to add more information here.
