@@ -13,13 +13,13 @@
 
 
 ### Topics in raw mode
-* {root}/meter/id
-* {root}/meter/type
+* {root}/meter/id (retain flag)
+* {root}/meter/type (retain flag)
 * {root}/meter/clock
-* {root}/meter/import/reactive/accumulated
-* {root}/meter/import/active/accumulated
-* {root}/meter/export/reactive/accumulated
-* {root}/meter/export/active/accumulated
+* {root}/meter/import/reactive/accumulated (retain flag)
+* {root}/meter/import/active/accumulated (retain flag)
+* {root}/meter/export/reactive/accumulated (retain flag)
+* {root}/meter/export/active/accumulated (retain flag)
 * {root}/meter/l1/current
 * {root}/meter/l1/voltage
 * {root}/meter/l2/current
