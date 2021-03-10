@@ -1,3 +1,7 @@
+In the [Release section](https://github.com/gskjold/AmsToMqttBridge/releases) of this repository, you will find precompiled binaries for ESP8266 and ESP32 boards.
+
+
+
 Use [esptool.py](https://github.com/espressif/esptool) for flashing.
 
 Linux:
