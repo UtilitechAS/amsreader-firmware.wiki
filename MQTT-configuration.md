@@ -13,6 +13,11 @@
 
 
 ### Topics in raw mode
+* {root}/id - MAC address (retain flag)
+* {root}/uptime - Device uptime in seconds
+* {root}/vcc - ESP Vcc in volts
+* {root}/rssi - ESP WiFi RSSI
+* {root}/temperature - Average temperature
 * {root}/meter/id (retain flag)
 * {root}/meter/type (retain flag)
 * {root}/meter/clock
@@ -32,12 +37,12 @@
 * {root}/meter/import/active
 
 If Entso-E API is enabled, the following will also be published:
-* {root}/price/[0-34] - Price for current hour (0) and every known hour from now (1-34)
-* {root}/price/min - The minimum known price within the next 24 hours
-* {root}/price/max - The maximum known price within the next 24 hours
-* {root}/price/cheapest/1hr - Timestamp when the cheapest 1hr period starts within the next 24 hours
-* {root}/price/cheapest/3hr - Timestamp when the cheapest 3hr period starts within the next 24 hours
-* {root}/price/cheapest/6hr - Timestamp when the cheapest 6hr period starts within the next 24 hours
+* {root}/price/[0-34] - Price for current hour (0) and every known hour from now (1-34) (retain flag)
+* {root}/price/min - The minimum known price within the next 24 hours (retain flag)
+* {root}/price/max - The maximum known price within the next 24 hours (retain flag)
+* {root}/price/cheapest/1hr - Timestamp when the cheapest 1hr period starts within the next 24 hours (retain flag)
+* {root}/price/cheapest/3hr - Timestamp when the cheapest 3hr period starts within the next 24 hours (retain flag)
+* {root}/price/cheapest/6hr - Timestamp when the cheapest 6hr period starts within the next 24 hours (retain flag)
 
 ### Domoticz
 Domoticz Configuration. Requires that a Domoticz MQTT-message-broker is setup. HOWTO: https://www.domoticz.com/wiki/MQTT.
