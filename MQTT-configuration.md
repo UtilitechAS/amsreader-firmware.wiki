@@ -18,6 +18,7 @@
 * {root}/vcc - ESP Vcc in volts
 * {root}/rssi - ESP WiFi RSSI
 * {root}/temperature - Average temperature
+* {root}/temperature/{address} - If you have multiple digital temperature sensors
 * {root}/meter/id (retain flag)
 * {root}/meter/type (retain flag)
 * {root}/meter/clock
