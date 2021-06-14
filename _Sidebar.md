@@ -7,3 +7,5 @@
 * [Temperature sensors](Temperature-sensors)
 * [ENTSO-E API](Configure-EntsoE-API)
 * [NTP configuration](NTP-configuration)
+
+* [Common issues](Common-issues)
