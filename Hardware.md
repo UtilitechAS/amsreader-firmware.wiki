@@ -1,7 +1,3 @@
-# Hardware options
-
-There are some designs to choose from these days, here are some options.
-
 ## Hardware from amsleser.no
 There are two models to choose from, Pow-U (universal) and Pow-K (kamstrup). Pow-U is designed to work with all three Norwegian brand meters, while Pow-K have been designed to plug directly into the module port on Kamstrup meters
 
