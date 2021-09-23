@@ -9,3 +9,4 @@
 * [ENTSO-E API](Configure-EntsoE-API)
 * [NTP configuration](NTP-configuration)
 * [Common issues](Common-issues)
+* [Message formats](Message-formats)
