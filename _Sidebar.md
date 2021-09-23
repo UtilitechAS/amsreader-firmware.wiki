@@ -1,3 +1,4 @@
+* [Hardware](hardware)
 * [Flashing](flashing)
 * [Initial setup](initial-setup)
 * [Meter configuration](Meter-configuration)
