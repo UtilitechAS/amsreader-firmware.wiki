@@ -1,6 +1,6 @@
 # Hardware options
 
-There are currently two possible hardware options for this project, both in need of external power supply. A self powered board is under development by a member of the community and is currently being tested. 
+There are some designs to choose from these days, here are some options.
 
 ## Hardware from amsleser.no
 There are two models to choose from, Pow-U (universal) and Pow-K (kamstrup). Pow-U is designed to work with all three Norwegian brand meters, while Pow-K have been designed to plug directly into the module port on Kamstrup meters
