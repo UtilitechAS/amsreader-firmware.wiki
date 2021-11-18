@@ -22,16 +22,20 @@
 * {root}/meter/id (retain flag)
 * {root}/meter/type (retain flag)
 * {root}/meter/clock
+* {root}/meter/powerfactor
 * {root}/meter/import/reactive/accumulated (retain flag)
 * {root}/meter/import/active/accumulated (retain flag)
 * {root}/meter/export/reactive/accumulated (retain flag)
 * {root}/meter/export/active/accumulated (retain flag)
 * {root}/meter/l1/current
 * {root}/meter/l1/voltage
+* {root}/meter/l1/powerfactor
 * {root}/meter/l2/current
 * {root}/meter/l2/voltage
+* {root}/meter/l2/powerfactor
 * {root}/meter/l3/current
 * {root}/meter/l3/voltage
+* {root}/meter/l3/powerfactor
 * {root}/meter/export/reactive
 * {root}/meter/export/active
 * {root}/meter/import/reactive
