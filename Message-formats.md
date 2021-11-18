@@ -97,6 +97,10 @@
     "i1" : 0.00, # L1 current
     "i2" : 0.00, # L2 current
     "i3" : 0.00, # L3 current
+    "f" : 0.00,  # Power factor
+    "f1" : 0.00, # L1 power factor
+    "f2" : 0.00, # L2 power factor
+    "f3" : 0.00, # L3 power factor
     "v" : 0.00,  # ESP voltage
     "r" : 0,     # WiFi RSSI
     "t" : 0.0,   # Temperature
