@@ -110,6 +110,7 @@
     "hm" : 0,    # HAN status
     "wm" : 0,    # WiFi status
     "mm" : 0,    # MQTT status
-    "me" : 0     # Last MQTT error
+    "me" : 0,    # Last MQTT error
+    "p" : 0.00   # Current hour price
 }
 ```
