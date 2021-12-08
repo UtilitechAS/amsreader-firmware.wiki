@@ -2,6 +2,7 @@
 * [Flashing](flashing)
 * [Initial setup](initial-setup)
 * [Meter configuration](Meter-configuration)
+  * [Known hardware configurations](Known-hardware-configurations)
 * [WiFi configuration](WiFi-configuration)
 * [MQTT configuration](MQTT-configuration)
 * [Web configuration](Web-configuration)
