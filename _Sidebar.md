@@ -10,4 +10,4 @@
 * [NTP configuration](NTP-configuration)
 * [Message formats](Message-formats)
 > 
-* [Common issues](Common-issues)
+* [FAQ](FAQ)
