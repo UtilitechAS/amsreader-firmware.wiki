@@ -1,7 +1,6 @@
 After flashing your device, use your computer or hand held device to connect to WiFi SSID "AMS2MQTT". After connecting, use a browser to access http://192.168.4.1 to set up.
 
 * **Hardware** - Choose the hardware you are using. If your hardware is not listet, use a generic ESP8266 or ESP32
-* **Meter** - This may be pre-populated with your meter vendor if autodetected, if not choose the meter you have
 * **WiFi** - SSID and PSK for the network you want your device to connect to. If you also want to set static IP, read more [here](/WiFi-Configuration)
 * **Hostname** - Either use the default name, or choose your own alphanumeric hostname
 
