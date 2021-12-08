@@ -1,4 +1,4 @@
-**NOTE:** Using this feature requires more than 20k available system memory. This is currently not possible to achieve with esp8266, so this is only available with esp32.
+**NOTE:** Using this feature requires more than 30k available system memory. This is currently not possible to achieve with esp8266, so this is only available with esp32.
 
 * **Token** - API token received from Entso-E, [read documentation how to aquire](https://transparency.entsoe.eu/content/static_content/Static%20content/web%20api/Guide.html#_authentication_and_authorisation)
 * **Region** - What region do you want prices from, [see a map](https://www.nordpoolgroup.com/Market-data1/#/nordic/map)
