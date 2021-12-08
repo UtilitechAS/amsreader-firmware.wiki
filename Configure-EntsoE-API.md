@@ -3,4 +3,4 @@
 * **Token** - API token received from Entso-E, [read documentation how to aquire](https://transparency.entsoe.eu/content/static_content/Static%20content/web%20api/Guide.html#_authentication_and_authorisation)
 * **Region** - What region do you want prices from, [see a map](https://www.nordpoolgroup.com/Market-data1/#/nordic/map)
 * **Currency** - What currency do you want to output prices in
-* **Multiplier** - Normally set to 1.0, but if you f.ex. want to add 25% tax, set 1.25, or even 125 if you also want to scale to subunit of currency
+* **Multiplier** - Normally set to 1.0, but if you f.ex. want to add 25% tax, set 1.25, or even 125 if you also want to scale to subunit of your currency
