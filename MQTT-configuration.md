@@ -13,41 +13,41 @@
 
 
 ### Topics in raw mode
-* {root}/id - MAC address (retain flag)
-* {root}/uptime - Device uptime in seconds
-* {root}/vcc - ESP Vcc in volts
-* {root}/rssi - ESP WiFi RSSI
-* {root}/temperature - Average temperature
-* {root}/temperature/{address} - If you have multiple digital temperature sensors
-* {root}/meter/id (retain flag)
-* {root}/meter/type (retain flag)
-* {root}/meter/clock
-* {root}/meter/powerfactor
-* {root}/meter/import/reactive/accumulated (retain flag)
-* {root}/meter/import/active/accumulated (retain flag)
-* {root}/meter/export/reactive/accumulated (retain flag)
-* {root}/meter/export/active/accumulated (retain flag)
-* {root}/meter/l1/current
-* {root}/meter/l1/voltage
-* {root}/meter/l1/powerfactor
-* {root}/meter/l2/current
-* {root}/meter/l2/voltage
-* {root}/meter/l2/powerfactor
-* {root}/meter/l3/current
-* {root}/meter/l3/voltage
-* {root}/meter/l3/powerfactor
-* {root}/meter/export/reactive
-* {root}/meter/export/active
-* {root}/meter/import/reactive
-* {root}/meter/import/active
+* {publish topic}/id - MAC address (retain flag)
+* {publish topic}/uptime - Device uptime in seconds
+* {publish topic}/vcc - ESP Vcc in volts
+* {publish topic}/rssi - ESP WiFi RSSI
+* {publish topic}/temperature - Average temperature
+* {publish topic}/temperature/{address} - If you have multiple digital temperature sensors
+* {publish topic}/meter/id (retain flag)
+* {publish topic}/meter/type (retain flag)
+* {publish topic}/meter/clock
+* {publish topic}/meter/powerfactor
+* {publish topic}/meter/import/reactive/accumulated (retain flag)
+* {publish topic}/meter/import/active/accumulated (retain flag)
+* {publish topic}/meter/export/reactive/accumulated (retain flag)
+* {publish topic}/meter/export/active/accumulated (retain flag)
+* {publish topic}/meter/l1/current
+* {publish topic}/meter/l1/voltage
+* {publish topic}/meter/l1/powerfactor
+* {publish topic}/meter/l2/current
+* {publish topic}/meter/l2/voltage
+* {publish topic}/meter/l2/powerfactor
+* {publish topic}/meter/l3/current
+* {publish topic}/meter/l3/voltage
+* {publish topic}/meter/l3/powerfactor
+* {publish topic}/meter/export/reactive
+* {publish topic}/meter/export/active
+* {publish topic}/meter/import/reactive
+* {publish topic}/meter/import/active
 
 If Entso-E API is enabled, the following will also be published:
-* {root}/price/[0-34] - Price for current hour (0) and every known hour from now (1-34) (retain flag)
-* {root}/price/min - The minimum known price within the next 24 hours (retain flag)
-* {root}/price/max - The maximum known price within the next 24 hours (retain flag)
-* {root}/price/cheapest/1hr - Timestamp when the cheapest 1hr period starts within the next 24 hours (retain flag)
-* {root}/price/cheapest/3hr - Timestamp when the cheapest 3hr period starts within the next 24 hours (retain flag)
-* {root}/price/cheapest/6hr - Timestamp when the cheapest 6hr period starts within the next 24 hours (retain flag)
+* {publish topic}/price/[0-34] - Price for current hour (0) and every known hour from now (1-34) (retain flag)
+* {publish topic}/price/min - The minimum known price within the next 24 hours (retain flag)
+* {publish topic}/price/max - The maximum known price within the next 24 hours (retain flag)
+* {publish topic}/price/cheapest/1hr - Timestamp when the cheapest 1hr period starts within the next 24 hours (retain flag)
+* {publish topic}/price/cheapest/3hr - Timestamp when the cheapest 3hr period starts within the next 24 hours (retain flag)
+* {publish topic}/price/cheapest/6hr - Timestamp when the cheapest 6hr period starts within the next 24 hours (retain flag)
 
 ### Domoticz
 Domoticz Configuration. Requires that a Domoticz MQTT-message-broker is setup. HOWTO: https://www.domoticz.com/wiki/MQTT.
