@@ -114,5 +114,6 @@
     "p" : 0.00,  # Current hour price,
     "c" : 0,     # Internal clock
     "mt" : 0     # Meter type
+    "ds" : 0     # Distribution system
 }
 ```
