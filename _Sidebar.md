@@ -11,6 +11,7 @@
 * [Temperature sensors](Temperature-sensors)
 * [ENTSO-E API](Configure-EntsoE-API)
 * [NTP configuration](NTP-configuration)
+* [GPIO configuration](GPIO-configuration)
 * [Message formats](Message-formats)
 > 
 * [FAQ](FAQ)
