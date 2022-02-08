@@ -60,10 +60,14 @@ If you have ESP32 and [ENTSO-E API](Configure-EntsoE-API) is configured, a bar c
 
 Consumption within each hour of the last 24 hours. Hour 9 is usage between 9-10 and is calculated when the first accumulated value is received after 10. Latest hour is at the right side of the graph.
 
+Some meters only report accumulated values at the top of the hour. If the software misses one of these, then the next calculation will cover two hours and divide the total value between the two missing hours.
+
 ### Energy use last month
 ![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/monthplot.png)
 
 Consumption within each day of the last month. Day 5 is usage from 00:00 to 23:59 that day and is calculated when the first accumulated value is received after midnight. Latest day is at the right side of the graph.
+
+Same as for daily graph, if a midnight value is missed, the next calculation will cover two days and be equally divided between the two.
 
 ### Temperature sensors
 ![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/tempsensors.png)
