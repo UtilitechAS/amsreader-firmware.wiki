@@ -4,6 +4,7 @@
 * [Dashboard overview](Dashboard-overview)
 * [Meter configuration](Meter-configuration)
   * [Known hardware configurations](Known-hardware-configurations)
+  * [Meter behaviour](Meter-behaviour)
   * [Threshold configuration](Threshold-configuration)
 * [WiFi configuration](WiFi-configuration)
 * [MQTT configuration](MQTT-configuration)
