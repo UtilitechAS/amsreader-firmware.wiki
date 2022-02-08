@@ -15,10 +15,17 @@ Configuration of the pin where LED is connected. The LED is used to indicate whe
       - If no message received from AMS in 30 sec, blink once
       - If MQTT error, blink twice
       - If WiFi not connected, blink three times
-- AP button - A button that can be used to swap between normal WiFi mode and AP mode (for configuration)
-- Temperature - Configure where DS18B20 sensors are connected. Read more in the [Temperature sensors](Temperature-sensors) section
-- Analog temp - Pin where a analog temperature sensor is connected. Read more in the [Temperature sensors](Temperature-sensors) section
-- Vcc - For ESP32, set a pin where Vcc sensor is connected. A voltage divider should be used
+### AP button 
+A button that can be used to swap between normal WiFi mode and AP mode (for configuration)
+### Temperature 
+Configure where DS18B20 sensors are connected. Read more in the [Temperature sensors](Temperature-sensors) section
+
+Analog temp - Pin where a analog temperature sensor is connected. Read more in the [Temperature sensors](Temperature-sensors) section
+
+### Vcc
+Voltage sensing for the power supply for the unit (3.3v). For ESP8266, the internal voltage sensor is enabled. Some ESP8266 development cards have a voltage divider connected to A0 which will disturb the internal sensor. In these cases, use offset and multiplier to get correct reading.
+
+- Pin - For ESP32, set a pin where Vcc sensor is connected. A voltage divider should be used
 - GND resistor - The value of the resistor between the pin and GND, in kohm
 - Vcc resistor - The value of the resistor between the pin and Vcc, in kohm
 - Multiplier - Vcc multiplier. Mostly used by ESP8266 with internal sensor, but can also be used instead of voltage divider config
