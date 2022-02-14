@@ -2,6 +2,7 @@ NTP is used to get a accurate date and time. This is needed for:
 - Day and month graph
 - Real time calculation of consumption
 - HTTPS communication with APIs (ENTSO-E)
+
 If NTP is not configured or it doesn't work, meter timestamp will be used if available.
 
 * **Enable** - Enable the NTP client
