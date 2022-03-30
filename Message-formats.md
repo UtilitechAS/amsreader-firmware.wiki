@@ -77,6 +77,32 @@
 }
 ```
 
+### Prices
+```
+{
+    "id" : "B4:E6:2D:97:17:91",                  # WiFi MAC address
+    "prices" : {
+        "0" : 0.0000,                            # Price for current hour
+        "1" : 0.0000,                            # Price one hour from now
+        "2" : 0.0000,                            # Price two hour from now
+        "3" : 0.0000,                            # Price three hour from now
+        "4" : 0.0000,                            # Price four hour from now
+        "5" : 0.0000,                            # Price five hour from now
+        "6" : 0.0000,                            # Price six hour from now
+        "7" : 0.0000,                            # Price seven hour from now
+        "8" : 0.0000,                            # Price eight hour from now
+        "9" : 0.0000,                            # Price nine hour from now
+        "10" : 0.0000,                           # Price ten hour from now
+        "11" : 0.0000,                           # Price eleven hour from now
+        "min" : 0.0000,                          # Lowest known price ahead
+        "max" : 0.0000,                          # Highest known price ahead
+        "cheapest1hr" : "2022-01-01T00:00:00Z",  # Timestamp for cheapest hour
+        "cheapest3hr" : "2022-01-01T00:00:00Z",  # Timestamp for cheapest combined 3 hour period
+        "cheapest6hr" : "2022-01-01T00:00:00Z"   # Timestamp for cheapest combined 6 hour period
+    }
+}
+```
+
 ## http://<ams_hostname>/data.json
 ```
 {
