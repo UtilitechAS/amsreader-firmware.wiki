@@ -9,3 +9,8 @@
 | Manufacturer | Baud | Parity |
 |-|-|-|
 | Kamstrup | 2400 | 8N1 |
+
+## Austria
+| Manufacturer | Baud | Parity | Grid operator |
+|-|-|-|-|
+| Sagemcom T210-D | 2400 | 8N1 | Netz Niederösterreich GmbH |
