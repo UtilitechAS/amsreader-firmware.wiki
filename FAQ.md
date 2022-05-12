@@ -9,3 +9,8 @@ A: Some development boards (f.ex. D1 mini and NodeMCU) has a voltage divider att
 Q: I have installed the firmware on a ESP32 board. Why is the voltage displayed in the GUI 0.00V ?
 
 A: Unlike ESP8266, ESP32 does not have internal voltage sensing. If you want to monitor the voltage on ESP32, you have to connect a voltage divider between GND and Vcc and input the divided voltage to a GPIO pin. Set up the pin and resistor values in the configuration in the GUI.
+***
+Q: Can you implement support for Kamstrup meter protocol? (KMP)
+
+A: This is as far as I know an undocumented proprietary protocol. Although there are implementations that exists in the wild, these are not documentation enough for me to implement without such meter at hand for testing. There is also a legal question, since you risk violating patents when implementing code from reverse engineered knowlede. In short, get Kamstrup to release me the documents and give the green light for having it implemented in an open source project and I'll do it.
+
