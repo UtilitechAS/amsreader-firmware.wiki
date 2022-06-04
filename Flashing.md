@@ -23,3 +23,18 @@ Substitute ```<port>``` with correct COM port your device is connected to. Ex /d
 If the device stops responding or unpredictable behaviour, a flash erase might be needed before flashing. Read more [here](https://docs.espressif.com/projects/esptool/en/latest/esp32/esptool/basic-commands.html#erase-flash-erase-flash-erase-region)
 
 ```esptool.py --port <port> erase_flash```
+
+
+### No USB-TTL adapter? How to use Raspberry PI GPIO for flashing
+The below wiring is valid for Pow-K, but can be adapted for any board that does not have a USB-TTL adapter
+
+External power header:
+* PI GPIO 2 (5V) to "+"
+* PI GPIO 6 (Ground) to "GND"
+
+FTDI 3v3 header:
+* PI GPIO 9 (GND) to "GND" (J2)
+* PI GPIO 8 (GPIO UART TX) to "tx" (J2)
+* PI GPIO 10 (GPI UART RX) to "rx" (J2)
+
+Put the board in flash mode (hold PROG and click RESET), then use esptool as explained above with port /dev/ttyAAMA0
