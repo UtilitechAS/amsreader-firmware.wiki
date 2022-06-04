@@ -50,15 +50,19 @@ If Entso-E API is enabled, the following will also be published:
 * {publish topic}/price/cheapest/6hr - Timestamp when the cheapest 6hr period starts within the next 24 hours (retain flag)
 
 ### Domoticz
-Domoticz Configuration. Requires that a Domoticz MQTT-message-broker is setup. HOWTO: https://www.domoticz.com/wiki/MQTT.
+Requires that a Domoticz MQTT-message-broker is setup. HOWTO: https://www.domoticz.com/wiki/MQTT.
 
-The following virtual sensors can currently be used:
+Domoticz MQTT payloads will be published to MQTT topic "domoticz/in". The Domoticz MQTT client must therefor be configured to use "domoticz/in as "Topic In Prefix". See https://www.domoticz.com/wiki/MQTT.
 
-Electricity (instant and counter)
-Electricity Current/Ampere 3 Phase
-Voltage
-see: https://www.domoticz.com/wiki/Domoticz_API/JSON_URL's
+The following virtual sensors can currently be used (see: https://www.domoticz.com/wiki/Domoticz_API/JSON_URL's):
 
-Create the sensors in Domoticz under Hardware > Dummy > Create virtual sensor, and use the IDX assigned to the sensor as input here.
+* **Electric (Instant+Counter)** Note: Relies on Total energy import "tPI", will not start updating until value is read (once an hour)
+* **Ampere** (3 Phase)
+* **Voltage** (One per phase)
 
-"Electricity (instant and counter)" relies on Total energy import "tPI" and will not start before the first value is read (once an hour).
+Create the sensors in Domoticz under Hardware > Dummy > Create virtual sensors, and use the IDX assigned to the sensor as input to the configuration here.
+
+### Home-Assistant
+Enables Home-Assistant auto discovery, data is published as JSON that is tailored for the auto discovery configuration.
+
+**NOTE** Auto discovery data is published to topic "homeassistant/sensor", **DO NOT** use this topic as **Publish topic**, please choose another topic (ex amsreader)
