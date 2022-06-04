@@ -34,7 +34,7 @@ External power header:
 
 FTDI 3v3 header:
 * PI GPIO 9 (GND) to "GND" (J2)
-* PI GPIO 8 (GPIO UART TX) to "tx" (J2)
-* PI GPIO 10 (GPI UART RX) to "rx" (J2)
+* PI GPIO 8 (UART TX) to "tx" (J2)
+* PI GPIO 10 (UART RX) to "rx" (J2)
 
 Put the board in flash mode (hold PROG and click RESET), then use esptool as explained above with port /dev/ttyAAMA0
