@@ -11,6 +11,7 @@
   * Domoticz - Specialized format used by Domoticz home automation, additional configuration is required
 * **SSL** - If your MQTT server is secured by SSL, add CA, Certificate and Private key for the connection and check the SSL checkbox
 
+**WARNING** ESP8266 may not have enough memory to perform MQTT with SSL. If you configure SSL and it does not work, a emergency factory reset will be necessary (or re-flash)
 
 ### Topics in raw mode
 * {publish topic}/id - MAC address (retain flag)
