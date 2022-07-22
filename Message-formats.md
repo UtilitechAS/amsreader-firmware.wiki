@@ -203,21 +203,21 @@
     "mt" : 0,            # Meter type
     "ds" : 0,            # Distribution system
     "ea" : {             # Energy accounting
-        "x" : 0.0,       # Maximum usage for a single hour this month
-        "t" : %d,        # Current active month threshold
+        "x" : 0.0,       # Max average of configured amount of hours
+        "t" : 0,         # Current active month threshold
         "h" : {          # Real time calculation this hour
-            "u" : %.2f,  # Consumption
-            "c" : %.2f   # Cost
+            "u" : 0.00,  # Consumption
+            "c" : 0.00   # Cost
         },
         "d" : {          # Real time calculation today
-            "u" : %.2f,  # Consumption
-            "c" : %.2f   # Cost
+            "u" : 0.00,  # Consumption
+            "c" : 0.00   # Cost
         },
         "m" : {          # Real time calculation this month
-            "u" : %.2f,  # Consumption
-            "c" : %.2f   # Cost
+            "u" : 0.00,  # Consumption
+            "c" : 0.00   # Cost
         }
     },
-    "c" : %lu            # Clock
+    "c" : 0              # Clock
 }
 ```
