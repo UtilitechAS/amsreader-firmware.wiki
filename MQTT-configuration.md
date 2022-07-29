@@ -42,6 +42,11 @@
 * {publish topic}/meter/import/reactive
 * {publish topic}/meter/import/active
 
+* {publish topic}/realtime/import/hour
+* {publish topic}/realtime/import/day
+* {publish topic}/realtime/import/threshold
+* {publish topic}/realtime/import/monthmax
+
 If Entso-E API is enabled, the following will also be published:
 * {publish topic}/price/[0-34] - Price for current hour (0) and every known hour from now (1-34) (retain flag)
 * {publish topic}/price/min - The minimum known price within the next 24 hours (retain flag)
