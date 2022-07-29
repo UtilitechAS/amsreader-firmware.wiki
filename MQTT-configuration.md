@@ -41,7 +41,6 @@
 * {publish topic}/meter/export/active
 * {publish topic}/meter/import/reactive
 * {publish topic}/meter/import/active
-
 * {publish topic}/realtime/import/hour
 * {publish topic}/realtime/import/day
 * {publish topic}/realtime/import/threshold
