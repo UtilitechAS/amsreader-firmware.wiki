@@ -43,8 +43,11 @@
 * {publish topic}/meter/import/active
 * {publish topic}/realtime/import/hour
 * {publish topic}/realtime/import/day
+* {publish topic}/realtime/import/peak/[1-5] (retain flag)
 * {publish topic}/realtime/import/threshold (retain flag)
 * {publish topic}/realtime/import/monthmax (retain flag)
+* {publish topic}/realtime/export/hour
+* {publish topic}/realtime/export/day
 
 If Entso-E API is enabled, the following will also be published:
 * {publish topic}/price/[0-34] - Price for current hour (0) and every known hour from now (1-34) (retain flag)
