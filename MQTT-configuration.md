@@ -13,6 +13,15 @@
 
 **WARNING** ESP8266 may not have enough memory to perform MQTT with SSL. If you configure SSL and it does not work, a emergency factory reset will be necessary (or re-flash)
 
+### JSON mode
+Sends all data on single topic with different format. Depending on your meters data output, you can receive the following:
+* [System](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#system-data)
+* [List 1](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-1) - Usually every 2.5s (Norway)
+* [List 2](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-2) - Usually every 10s (Norway)
+* [List 3](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-3) - Usually every hour (Norway)
+* [List 4](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-4) - Most likely every 10s (Denmark)
+* [Prices](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#prices) - On top of the hour when price of current hour changes
+
 ### Topics in raw mode
 * {publish topic}/id - MAC address (retain flag)
 * {publish topic}/uptime - Device uptime in seconds
@@ -49,7 +58,7 @@
 * {publish topic}/realtime/export/hour
 * {publish topic}/realtime/export/day
 
-If Entso-E API is enabled, the following will also be published:
+If ENTSO-E API is enabled, price data is also published. Only when price for current hour is changed on top of the hour:
 * {publish topic}/price/[0-34] - Price for current hour (0) and every known hour from now (1-34) (retain flag)
 * {publish topic}/price/min - The minimum known price within the next 24 hours (retain flag)
 * {publish topic}/price/max - The maximum known price within the next 24 hours (retain flag)
