@@ -15,7 +15,7 @@
 
 ### JSON mode
 Sends all data on single topic with different format. Depending on your meters data output, you can receive the following:
-* [System](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#system-data)
+* [System](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#system-data) - Every 10s
 * [List 1](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-1) - Usually every 2.5s (Norway)
 * [List 2](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-2) - Usually every 10s (Norway)
 * [List 3](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-3) - Usually every hour (Norway)
