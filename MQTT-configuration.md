@@ -14,13 +14,13 @@
 **WARNING** ESP8266 may not have enough memory to perform MQTT with SSL. If you configure SSL and it does not work, a emergency factory reset will be necessary (or re-flash)
 
 ### JSON mode
-Sends all data on single topic with different format. Depending on your meters data output, you can receive the following:
-* [System](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#system-data) - Every 10s
+Sends all data on single topic with different format. Depending on your meters data output, you can receive one or more of the following:
 * [List 1](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-1) - Usually every 2.5s (Norway)
 * [List 2](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-2) - Usually every 10s (Norway)
 * [List 3](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-3) - Usually every hour (Norway)
 * [List 4](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#list-4) - Most likely every 10s (Denmark)
-* [Prices](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#prices) - On top of the hour when price of current hour changes
+* [System](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#system-data) - Every 10s
+* [Prices](https://github.com/gskjold/AmsToMqttBridge/wiki/Message-formats#prices) - On top of the hour when price of current hour changes, only if price API is enabled
 
 ### Topics in raw mode
 * {publish topic}/id - MAC address (retain flag)
