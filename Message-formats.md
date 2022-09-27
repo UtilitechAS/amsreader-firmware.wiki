@@ -1,5 +1,18 @@
 ## JSON payload sent to MQTT
 
+### System data
+```
+{
+    "id" : "",
+    "name" : "",
+    "up" : 0,
+    "vcc" : 0.000,
+    "rssi": 0,
+    "temp": 0.00,
+    "version": ""
+}
+```
+
 ### List 1
 ```
 {
