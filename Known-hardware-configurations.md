@@ -1,7 +1,8 @@
 ## Norway
 | Manufacturer | Baud | Parity | Encryption |
 |-|-|-|-|
-| Aidon | 2400 | 8E1 | No |
+| Aidon with built in interface | 2400 | 8E1 | No |
+| Aidon with Rejlers Politerm interface | 2400 | 8N1 | No |
 | Kaifa | 2400 | 8E1 | No |
 | Kamstrup | 2400 | 8N1 | No |
 
