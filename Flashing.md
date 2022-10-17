@@ -19,6 +19,17 @@ Substitute ```<port>``` with correct COM port your device is connected to. Ex /d
 
 ```esptool.py --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x10000 firmware.bin```
 
+### ESP32S2
+The S2 version of ESP32 has the same procedure, but different files. Get them from the [Release section](https://github.com/gskjold/AmsToMqttBridge/releases) of this repository. The third file is the bootloader file that you can get from [Arduino ESP32S2 bootloader](https://github.com/espressif/arduino-esp32/tree/master/tools/sdk/esp32s2/bin). The default bootloader is [bootloader_qio_40m.bin](https://github.com/espressif/arduino-esp32/raw/master/tools/sdk/esp32s2/bin/bootloader_qio_40m.bin)
+
+```esptool.py --chip esp32s2 --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 bootloader.bin 0x8000 partitions.bin 0x10000 firmware.bin```
+
+When firmware is already installed and you use esptool to upgrade to a new version, a shorter command can be used to avoid config being overwritten
+
+Substitute ```<port>``` with correct COM port your device is connected to. Ex /dev/ttyUSB0 for Linux or COM1 for Windows
+
+```esptool.py --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x10000 firmware.bin```
+
 ### Erase flash
 If the device stops responding or unpredictable behaviour, a flash erase might be needed before flashing. Read more [here](https://docs.espressif.com/projects/esptool/en/latest/esp32/esptool/basic-commands.html#erase-flash-erase-flash-erase-region)
 
