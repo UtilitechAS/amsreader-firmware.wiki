@@ -1,3 +1,7 @@
+Q: My meter delivers data, but AMS reports No Data Received or checksum error
+
+A: Please check the baud rate and parity. See [Known hardware configurations](Known-hardware-configurations) for more information
+***
 Q: I connected the M-BUS adapter to RX on my development board, why can't I receive any data?
 
 A: Development cards with USB interface have the USB-TTL chip connected to RX and TX pin on the ESP. This means that RX cannot be used for the MBUS-TTL adapter. Use a different pin for HAN RX.
