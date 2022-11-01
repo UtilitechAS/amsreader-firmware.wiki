@@ -9,9 +9,17 @@
   * Raw (full) - Raw values sent to separate topics, see list of all topic further down
   * Raw (minimal) - Same as full, but only send value if it has changed
   * Domoticz - Specialized format used by Domoticz home automation, additional configuration is required
-* **SSL** - If your MQTT server is secured by SSL, add CA, Certificate and Private key for the connection and check the SSL checkbox
+* **SSL** - If your MQTT server is secured by SSL, upload CA, Certificate and Private key for the connection and then check the SSL checkbox
+
+All SSL files should be uploaded in DER format, usually .pem or .crt file extension. All the files need to be uploaded for SSL to work.
+
+* **CA** - The CA that your certificate and private key was signed with
+* **Certificate** - The client certificate file
+* **Private key** - The client private key file
 
 **WARNING** ESP8266 may not have enough memory to perform MQTT with SSL. If you configure SSL and it does not work, a emergency factory reset will be necessary (or re-flash)
+
+
 
 ### JSON mode
 Sends all data on single topic with different format. Depending on your meters data output, you can receive one or more of the following:
