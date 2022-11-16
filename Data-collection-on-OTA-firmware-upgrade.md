@@ -1,0 +1,1 @@
+When upgrading your device, relevant information to determine what firmware your device should get will be sent to a centralized server. The information is also kept for statistical purposes.
