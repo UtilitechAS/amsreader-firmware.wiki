@@ -1,10 +1,9 @@
 * **SSID** - The name of your wireless network
-* **PSK** - The password to connect
-* **Hostname** - Used as to register hostname with DHCP
-* **mDNS** - If enabled, the device can be reached from local network via http://hostname.local
-* **Static IP** - Optional, if you would like to spcify a static IP for your device
+* **Password** - The password to connect
+* **Power saving** - Power saving scheme for WiFi. Default will be good for most devices. If you have a BUS powered device, Minimum or even Maximum may be necessary for stable operation.
+* **Power** - Power output of the WiFi. Keep at highest number unless you know what you are doing. This can be tuned to lower power consumption even further or even to improve reception.
 
-If you have a BUS powered device, your WiFi settings and other devices on your WiFi may impact power consumption of your device. If the power consumption gets too high, your device may reboot randomly. A good rule for these type of devices is to have a dedicated IoT WiFi with a low amount of traffic and the following configuration:
+If you have a BUS powered device (ex. Pow-U), your WiFi settings and other devices on your WiFi may impact power consumption of your device. If the power consumption gets too high, your device may reboot randomly. A good rule for these type of devices is to have a dedicated IoT WiFi with a low amount of traffic and the following configuration:
 
 - 2.4GHz (No problem if combined with 5GHz)
 - Roaming disabled (802.11r)
