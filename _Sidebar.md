@@ -7,6 +7,7 @@
   * [Meter behaviour](Meter-behaviour)
   * [Threshold configuration](Threshold-configuration)
 * [WiFi configuration](WiFi-configuration)
+* [Network configuration](Network-configuration)
 * [MQTT configuration](MQTT-configuration)
 * [Web configuration](Web-configuration)
 * [Temperature sensors](Temperature-sensors)
