@@ -212,23 +212,29 @@
     "mm" : 0,            # MQTT status
     "me" : 0,            # Last MQTT error
     "p" : 0.00,          # Current hour price,
-    "c" : 0,             # Internal clock
     "mt" : 0,            # Meter type
     "ds" : 0,            # Distribution system
     "ea" : {             # Energy accounting
         "x" : 0.0,       # Max average of configured amount of hours
+        "p" : [0.0, 0.0],# Peak hourly consumption this month. Relates to Norwegian tariff
         "t" : 0,         # Current active month threshold
         "h" : {          # Real time calculation this hour
             "u" : 0.00,  # Consumption
-            "c" : 0.00   # Cost
+            "c" : 0.00,  # Cost
+            "p" : 0.00,  # Production
+            "i" : 0.00   # Income
         },
         "d" : {          # Real time calculation today
             "u" : 0.00,  # Consumption
-            "c" : 0.00   # Cost
+            "c" : 0.00,  # Cost
+            "p" : 0.00,  # Production
+            "i" : 0.00   # Income
         },
         "m" : {          # Real time calculation this month
             "u" : 0.00,  # Consumption
-            "c" : 0.00   # Cost
+            "c" : 0.00,  # Cost
+            "p" : 0.00,  # Production
+            "i" : 0.00   # Income
         }
     },
     "c" : 0              # Clock
