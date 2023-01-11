@@ -152,7 +152,9 @@
         "h" : 0.00,  # Consumption this hour
         "d" : 0.0,   # Consumption total today
         "t" : 0,     # Current active month threshold
-        "x" : 0.00   # Maximum usage for a single hour this month
+        "x" : 0.00,  # Maximum usage for a single hour this month,
+        "he" : 0.00, # Export this hour
+        "de" : 0.00  # Export total today
     }
 }
 ```
