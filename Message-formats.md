@@ -16,21 +16,23 @@
 ### List 1
 ```
 {
-    "id" : "",     # WiFi MAC address
-    "name" : "",   # MQTT Client ID
-    "up" : 0,      # Uptime in seconds
-    "t" : 0,       # Package timestamp in unixtime
-    "vcc" : 0.000, # ESP voltage
-    "rssi": 0,     # WiFi RSSI
-    "temp": 0.00,  # Temperature
-    "data" : {     # Data extracted from MBUS datagram
-        "P" : 0    # Active power
+    "id" : "",       # WiFi MAC address
+    "name" : "",     # MQTT Client ID
+    "up" : 0,        # Uptime in seconds
+    "t" : 0,         # Package timestamp in unixtime
+    "vcc" : 0.000,   # ESP voltage
+    "rssi": 0,       # WiFi RSSI
+    "temp": 0.00,    # Temperature
+    "data" : {       # Data extracted from MBUS datagram
+        "P" : 0      # Active power
     },
-    "realtime" : { # Data from realtime calculator
-        "h" : 0.00,# Consumption this hour
-        "d" : 0.0, # Consumption total today
-        "t" : 0,   # Current active month threshold
-        "x" : 0.00 # Maximum usage for a single hour this month
+    "realtime" : {   # Data from realtime calculator
+        "h" : 0.00,  # Consumption this hour
+        "d" : 0.0,   # Consumption total today
+        "t" : 0,     # Current active month threshold
+        "x" : 0.00,  # Maximum usage for a single hour this month,
+        "he" : 0.00, # Export this hour
+        "de" : 0.00  # Export total today
     }
 }
 ```
@@ -64,7 +66,9 @@
         "h" : 0.00,  # Consumption this hour
         "d" : 0.0,   # Consumption total today
         "t" : 0,     # Current active month threshold
-        "x" : 0.00   # Maximum usage for a single hour this month
+        "x" : 0.00,  # Maximum usage for a single hour this month,
+        "he" : 0.00, # Export this hour
+        "de" : 0.00  # Export total today
     }
 }
 ```
@@ -103,7 +107,9 @@
         "h" : 0.00,  # Consumption this hour
         "d" : 0.0,   # Consumption total today
         "t" : 0,     # Current active month threshold
-        "x" : 0.00   # Maximum usage for a single hour this month
+        "x" : 0.00,  # Maximum usage for a single hour this month,
+        "he" : 0.00, # Export this hour
+        "de" : 0.00  # Export total today
     }
 }
 ```
