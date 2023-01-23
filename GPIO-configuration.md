@@ -5,6 +5,9 @@ Select the pin that your meter is connected to. There will be two different type
 
 On ESP8266, UART2 is pin swap of UART0.
 
+### AP button 
+A button that can be used to swap between normal WiFi mode and AP mode (for configuration). For known devices that have a suitable button, this will be configured by the selection of board type in initial setup. For generic board type this will not be configured by default. The reason behind this is that different development cards may have voltage dividers and pull up/down resistors connected to the configured pin which in turn could render the software unresponsive.
+
 ### LED
 Configuration of the pin where LED is connected. The LED is used to indicate when valid data is received, errors and AP mode
 - LED - A general LED that can be used when a colored LED is not available. Set pin number and check "inv" is signal should be inverted
@@ -15,9 +18,6 @@ Configuration of the pin where LED is connected. The LED is used to indicate whe
       - If no message received from AMS in 30 sec, blink once
       - If MQTT error, blink twice
       - If WiFi not connected, blink three times
-
-### AP button 
-A button that can be used to swap between normal WiFi mode and AP mode (for configuration). For known devices that have a suitable button, this will be configured by the selection of board type in initial setup. For generic board type this will not be configured by default. The reason behind this is that different development cards may have voltage dividers and pull up/down resistors connected to the configured pin which in turn could render the software unresponsive.
 
 ### Temperature 
 Configure where DS18B20 sensors are connected. Read more in the [Temperature sensors](Temperature-sensors) section
