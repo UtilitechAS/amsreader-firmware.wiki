@@ -91,3 +91,66 @@ Create the sensors in Domoticz under Hardware > Dummy > Create virtual sensors, 
 Enables Home-Assistant auto discovery, data is published as JSON that is tailored for the auto discovery configuration.
 
 **NOTE** Auto discovery data is published to topic "homeassistant/sensor", **DO NOT** use this topic as **Publish topic**, please choose another topic (ex amsreader)
+
+Please note:
+- Some sensors may be zero if there is no data available
+- Not all meters report all of these values
+- All price and cost related values are only available if price API if configured and enabled in [General configuration](General-configuration)
+
+Here is a list of available sensors.
+* Status - WiFi RSSI
+* Supply volt - The voltage of the devices power source
+* Temperature - The average temperature of all attached temperature sensors
+* Active import
+* L1 active import
+* L2 active import
+* L3 active import
+* Active export
+* L1 active export
+* L2 active export
+* L3 active export
+* Reactive export
+* L1 current
+* L2 current
+* L3 current
+* L1 voltage
+* L2 voltage
+* L3 voltage
+* Accumulated active import
+* Accumulated active export
+* Accumulated reactive import
+* Accumulated reactive export
+* Power factor
+* L1 power factor
+* L2 power factor
+* L3 power factor
+* Price current hour
+* Price next hour
+* Price in two hours
+* Price in three hours
+* Price in four hours
+* Price in five hours
+* Price in six hours
+* Price in seven hours
+* Price in eight hours
+* Price in nine hours
+* Price in ten hours
+* Price in eleven hours
+* Minimum price ahead
+* Maximum price ahead
+* Cheapest 1hr period ahead
+* Cheapest 3hr period ahead
+* Cheapest 6hr period ahead
+* Month max - Peak maximum this month, based on your configuration in [Threshold configuration](Threshold-configuration)
+* Tariff threshold - Current threshold based on the month max and your configuration in [Threshold configuration](Threshold-configuration)
+* Current hour used - How many kWh used this hour
+* Current hour cost - How much did the kWh used this hour cost
+* Current hour produced - How many kWh was exported (If you have production)
+* Current day used
+* Current day cost
+* Current day produced
+* Current month peak 1
+* Current month peak 2
+* Current month peak 3
+* Current month peak 4
+* Current month peak 5
