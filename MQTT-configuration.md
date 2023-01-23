@@ -1,15 +1,15 @@
-* **Host** - Hostname or IP for MQTT server. If you are using MQTT SSL, this needs to be the hostname reported by the SSL certificate
+* **SSL** - Tick this if your MQTT server is secured by SSL. Buttons to upload CA, Certificate and Private key will appear
+* **Server** - Hostname or IP for MQTT server. If you are using MQTT SSL, this needs to be the hostname reported by the SSL certificate
 * **Port** - Port for MQTT, normally 1883 for plain and 8883 for SSL
-* **Client ID** - A alphanumeric identitifier for your device. This needs to be unique for the MQTT server
-* **Publish topic** - The topic we will publish data to. If Raw mode is used, this is the root topic for all values
 * **Username** - If authentication is enabled on your MQTT server
 * **Password** - If authentication is enabled on your MQTT server
+* **Client ID** - A alphanumeric identitifier for your device. This needs to be unique for the MQTT server
 * **Payload** - How to output the data, valid choices are:
   * JSON - A JSON containing all data from the meter
   * Raw (full) - Raw values sent to separate topics, see list of all topic further down
   * Raw (minimal) - Same as full, but only send value if it has changed
   * Domoticz - Specialized format used by Domoticz home automation, additional configuration is required
-* **SSL** - If your MQTT server is secured by SSL, upload CA, Certificate and Private key for the connection and then check the SSL checkbox
+* **Publish topic** - The topic we will publish data to. If Raw mode is used, this is the root topic for all values
 
 All SSL files should be uploaded in DER format, usually .pem or .crt file extension. All the files need to be uploaded for SSL to work.
 
