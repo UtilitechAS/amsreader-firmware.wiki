@@ -2,6 +2,7 @@
 * [Flashing](flashing)
 * [Initial setup](initial-setup)
 * [Dashboard overview](Dashboard-overview)
+* [General configuration](General-configuration)
 * [Meter configuration](Meter-configuration)
   * [Known hardware configurations](Known-hardware-configurations)
   * [Meter behaviour](Meter-behaviour)
@@ -9,10 +10,8 @@
 * [WiFi configuration](WiFi-configuration)
 * [Network configuration](Network-configuration)
 * [MQTT configuration](MQTT-configuration)
-* [Web configuration](Web-configuration)
 * [Temperature sensors](Temperature-sensors)
 * [ENTSO-E API](Configure-EntsoE-API)
-* [NTP configuration](NTP-configuration)
 * [GPIO configuration](GPIO-configuration)
 * [Message formats](Message-formats)
 > 
