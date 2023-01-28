@@ -1,12 +1,13 @@
 ### Header 
 ![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/main-header.png)
 
-In the main header you will find the menu and four indicators: ESP, HAN, WiFi and MQTT. These will change color depending on the state.
+In the main header you will find the uptime, temperature, free memory and four indicators: ESP, HAN, WiFi and MQTT. These will change color depending on the state.
 
 #### ESP
 * Green - Voltage is within recommended range (ESP32: 3.1 - 3.5, ESP8266: 2.8 - 3.5)
 * Yellow - Voltage is low, but within operating range (ESP32: 3.0 - 3.6, ESP8266: 2.7 - 3.6)
 * Red - Voltage is outside operating range
+* Will also show voltage if present
 
 #### HAN
 * Green - Less than 15 sec since last received message
@@ -23,16 +24,13 @@ In the main header you will find the menu and four indicators: ESP, HAN, WiFi an
 * Yellow - Not connected (reconnecting)
 * Red - Error reported
 
-### Status bar
-![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/status-bar.png)
+Date and time. Will only show month, day and timestamp if the timestamp equals your browsers date. Turns red and shows full date if not.
 
-Below the main header there is a status bar that can contain up to six items:
-- Uptime formatted in human readable description
-- Temperature if sensor(s) are present
-- ESP volt if Vcc have been configured in GPIO configuration
-- WiFi RSSI
-- Free memory
-- Date and time. Will only show month, day and timestamp if the timestamp equals your browsers date. Turns red and shows full date if not.
+Lastly there are three buttons with icons for:
+- Help - Takes you to this wiki
+- Info - Shows a status page for your device
+- Config - Takes you to the configuration menu
+
 
 ### Sensor displays
 ![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/sensor-displays.png)
