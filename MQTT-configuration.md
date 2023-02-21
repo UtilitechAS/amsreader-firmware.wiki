@@ -6,10 +6,10 @@
 * **Client ID** - A alphanumeric identitifier for your device. This needs to be unique between all clients connect to the MQTT server
 * **Payload** - How to output the data, valid choices are:
   * [JSON](#json-mode) - A JSON containing all data from the meter
-  * Raw (full) - Raw values sent to separate topics, see list of all topic further down
-  * Raw (minimal) - Same as full, but only send value if it has changed
-  * Domoticz - Specialized format used by Domoticz home automation, additional configuration is required
-  * Home Assistant - Uses a different type of JSON data, but also sends information about sensors to HA for autodiscovery
+  * [Raw (full)](#topics-in-raw-mode) - Raw values sent to separate topics, see list of all topic further down
+  * [Raw (minimal)](#topics-in-raw-mode) - Same as full, but only send value if it has changed
+  * [Domoticz](#domoticz) - Specialized format used by Domoticz home automation, additional configuration is required
+  * [Home Assistant](#home-assistant) - Uses a different type of JSON data, but also sends information about sensors to HA for autodiscovery
 * **Publish topic** - The topic we will publish data to
   * Required field, no data will be sent if this is blank
   * If Raw payload is used, this is the root topic for all values
