@@ -3,13 +3,18 @@
 * **Port** - Port for MQTT, normally 1883 for plain and 8883 for SSL
 * **Username** - If authentication is enabled on your MQTT server
 * **Password** - If authentication is enabled on your MQTT server
-* **Client ID** - A alphanumeric identitifier for your device. This needs to be unique for the MQTT server
+* **Client ID** - A alphanumeric identitifier for your device. This needs to be unique between all clients connect to the MQTT server
 * **Payload** - How to output the data, valid choices are:
-  * JSON - A JSON containing all data from the meter
+  * [JSON](#json-mode) - A JSON containing all data from the meter
   * Raw (full) - Raw values sent to separate topics, see list of all topic further down
   * Raw (minimal) - Same as full, but only send value if it has changed
   * Domoticz - Specialized format used by Domoticz home automation, additional configuration is required
-* **Publish topic** - The topic we will publish data to. If Raw mode is used, this is the root topic for all values
+  * Home Assistant - Uses a different type of JSON data, but also sends information about sensors to HA for autodiscovery
+* **Publish topic** - The topic we will publish data to
+  * Required field, no data will be sent if this is blank
+  * If Raw payload is used, this is the root topic for all values
+  * In case of Home Assistant payload, this still needs to be set, but DO NOT use "homeassistant" as value
+  * If you have multiple AMS readers sending to the same MQTT broker, the publish topic must be unique
 
 All SSL files should be uploaded in DER format, usually .pem or .crt file extension. All the files need to be uploaded for SSL to work.
 
