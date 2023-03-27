@@ -1,0 +1,8 @@
+The device can exist with no internet connection, but it depends on your configuration. Price fetching requires at least one opening and NTP can require an opening if the NTP server is outside your network.
+
+| Name | FQDN | Port | Protocol | Mime type |
+|-|-|-|-|-|
+| Price fetch with ENTSO-E API key | web-api.tp.entsoe.eu | 443/tcp | HTTP | text/xml |
+| Price fetch with ENTSO-E API key | data.norges-bank.no | 443/tcp | HTTP |  application/xml |
+| Price fetch without ENTSO-E API key | hub.amsleser.no | 80/tcp | HTTP |  application/octet-stream |
+| NTP | _configuration dependent_ | 123/udp | NTP |
