@@ -2,7 +2,7 @@ The device can exist with no internet connection, but it depends on your configu
 
 | Name | FQDN | Port | Protocol | Mime type |
 |-|-|-|-|-|
-| Price fetch with ENTSO-E API key | web-api.tp.entsoe.eu | 443/tcp | HTTP | text/xml |
-| Price fetch with ENTSO-E API key | data.norges-bank.no | 443/tcp | HTTP |  application/xml |
+| Price fetch with ENTSO-E API key | web-api.tp.entsoe.eu | 443/tcp | HTTP/SSL | text/xml |
+| Price fetch with ENTSO-E API key | data.norges-bank.no | 443/tcp | HTTP/SSL |  application/xml |
 | Price fetch without ENTSO-E API key | hub.amsleser.no | 80/tcp | HTTP |  application/octet-stream |
 | NTP | _configuration dependent_ | 123/udp | NTP |
