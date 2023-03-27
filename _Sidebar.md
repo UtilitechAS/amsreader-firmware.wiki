@@ -9,6 +9,7 @@
   * [Threshold configuration](Threshold-configuration)
 * [WiFi configuration](WiFi-configuration)
 * [Network configuration](Network-configuration)
+  * [Firewall requirements](Firewall-requirements)
 * [MQTT configuration](MQTT-configuration)
 * [Temperature sensors](Temperature-sensors)
 * [ENTSO-E API](Configure-EntsoE-API)
