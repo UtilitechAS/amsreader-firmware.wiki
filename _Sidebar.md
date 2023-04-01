@@ -12,7 +12,6 @@
   * [Firewall requirements](Firewall-requirements)
 * [MQTT configuration](MQTT-configuration)
 * [Temperature sensors](Temperature-sensors)
-* [ENTSO-E API](Configure-EntsoE-API)
 * [GPIO configuration](GPIO-configuration)
 * [Message formats](Message-formats)
 > 
