@@ -97,6 +97,11 @@ Enables Home-Assistant auto discovery, data is published as JSON that is tailore
 
 **NOTE** Auto discovery data is published to topic "homeassistant/sensor", **DO NOT** use this topic as **Publish topic**, please choose another topic (ex amsreader)
 
+Configuration options:
+- **Discovery topic prefix** - Option to replace "homeassistant" with your own topic (publish sensors to yourtopic/sensor/ instead of homeassistant/sensor)
+- **Hostname for URL** - In case http://myhostname.local/ does not work for you, a custom hostname or IP can be configured here
+- **Name tag** - Appends a name tag at end of device name ("AMS reader (My name)") and in front of sensors ("[My name] sensor name")
+
 Please note:
 - Some sensors may be zero if there is no data available
 - Not all meters report all of these values
@@ -110,6 +115,7 @@ Here is a list of available sensors.
 * L1 active import
 * L2 active import
 * L3 active import
+* Reactive import
 * Active export
 * L1 active export
 * L2 active export
@@ -129,18 +135,7 @@ Here is a list of available sensors.
 * L1 power factor
 * L2 power factor
 * L3 power factor
-* Price current hour
-* Price next hour
-* Price in two hours
-* Price in three hours
-* Price in four hours
-* Price in five hours
-* Price in six hours
-* Price in seven hours
-* Price in eight hours
-* Price in nine hours
-* Price in ten hours
-* Price in eleven hours
+* Price (up to 36 sensors from current hour and into the future)
 * Minimum price ahead
 * Maximum price ahead
 * Cheapest 1hr period ahead
@@ -151,11 +146,13 @@ Here is a list of available sensors.
 * Current hour used - How many kWh used this hour
 * Current hour cost - How much did the kWh used this hour cost
 * Current hour produced - How many kWh was exported (If you have production)
+* Current hour income - How much income for produced kWh (If you have production)
 * Current day used
 * Current day cost
 * Current day produced
-* Current month peak 1
-* Current month peak 2
-* Current month peak 3
-* Current month peak 4
-* Current month peak 5
+* Current day income
+* Current month used
+* Current month cost
+* Current month produced
+* Current month income
+* Current month peak (1 through 5, depends on how many are configured on tariff settings)
