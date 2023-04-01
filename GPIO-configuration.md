@@ -5,6 +5,8 @@ Select the pin that your meter is connected to. There will be two different type
 
 On ESP8266, UART2 is pin swap of UART0.
 
+Uncheck the "pullup" checkbox to disable the default pullup on the GPIO.
+
 ### AP button 
 A button that can be used to swap between normal WiFi mode and AP mode (for configuration). For known devices that have a suitable button, this will be configured by the selection of board type in initial setup. For generic board type this will not be configured by default. The reason behind this is that different development cards may have voltage dividers and pull up/down resistors connected to the configured pin which in turn could render the software unresponsive.
 
