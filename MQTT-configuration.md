@@ -1,3 +1,7 @@
+This firmware is using [256dpi/arduino-mqtt ](https://github.com/256dpi/arduino-mqtt) which is currently implementing MQTT 3.1.1. 
+
+### Configuration options
+
 * **SSL** - Tick this if your MQTT server is secured by SSL. Buttons to upload CA, Certificate and Private key will appear
 * **Server** - Hostname or IP for MQTT server. If you are using MQTT SSL, this needs to be the hostname reported by the SSL certificate
 * **Port** - Port for MQTT, normally 1883 for plain and 8883 for SSL
