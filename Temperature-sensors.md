@@ -1,7 +1,7 @@
 Both digital and analog sensors are supported, but only digital sensor input can support multiple sensors.
 
 ## Digital
-Use DS18B20 series digital temperature sensors. The GPIO pin for the sensor can be configured from the GPIO settings page. From v1.4, multiple sensors are supported and can be configured with different names.
+Use DS18B20 series digital temperature sensors. The GPIO pin for the sensor can be configured from the GPIO settings page. From v1.4, multiple sensors are supported and can be configured.
 
 For more information on which sensors have been tested and how to correctly wire the sensors, see here:
 * [Dallas Temperature Arduino plugin GitHub page](https://github.com/milesburton/Arduino-Temperature-Control-Library)
