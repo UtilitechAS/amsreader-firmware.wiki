@@ -20,6 +20,5 @@
 ## Sweden
 | Manufacturer | Baud | Parity | Grid operator | Encryption |
 |-|-|-|-|-|
-| Kamstrup Omnipower Three-phase meter | 2400 | 8N1 | [Boo Energi](https://www.booenergi.se/) | Yes |
-| Kamstrup Omnipower Two-phase and Three-phase meter | 2400 | 8N1 | other operators | No |
+| Kamstrup Omnipower Two-phase and Three-phase meter | 2400 | 8N1 | All operators | No |
 | Sanxing S34U18 | 115200 | 8N1 | Vattenfall | No |
