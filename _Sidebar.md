@@ -3,6 +3,7 @@
 * [Initial setup](initial-setup)
 * [Dashboard overview](Dashboard-overview)
 * [General configuration](General-configuration)
+  * [Price API description](Price-API-description)
 * [Meter configuration](Meter-configuration)
   * [Known hardware configurations](Known-hardware-configurations)
   * [Meter behaviour](Meter-behaviour)
