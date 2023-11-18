@@ -320,7 +320,7 @@
     "i21": 1.19,
     "i22": 1.11,
     "i23": 0.74,
-    "e00": 0.00, # Expoort at UTC hour 0
+    "e00": 0.00, # Export at UTC hour 0
     "e01": 0.00, # and so on...
     "e02": 0.00,
     "e03": 0.00,
