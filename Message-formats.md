@@ -204,6 +204,7 @@
     "u3" : 0.0,          # L3 voltage
     "i1" : 0.00,         # L1 current
     "i2" : 0.00,         # L2 current
+    "i2e" : false,       # Indicator if L2 current is estimated
     "i3" : 0.00,         # L3 current
     "f" : 0.00,          # Power factor
     "f1" : 0.00,         # L1 power factor
