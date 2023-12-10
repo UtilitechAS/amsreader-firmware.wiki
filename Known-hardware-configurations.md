@@ -1,3 +1,6 @@
+> [!NOTE]
+> The table is too wide for the page. The rightmost columns can be seen by dragging the handle at the bottom of the table.
+
 | Smart meter manufacturer | Model | Interface socket | Baud rate | Parity | Encryption | Physical signal interface | Known countries<br/><sup id="a1">Note 1</sup> | Payload protocol | Standard | Our product |
 | ------------------------ | ----- | ---------------- | --------- | ------ | ---------- | ------------------------- | -------------------- | ---------------- | -------- | ----------- |
 | Aidon with built-in interface | 6442, 6490, 6492 | RJ11/12 | 115200 | 8N1 | No | Open collector | Sweden | P1-DSMR v5.0.2 | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
