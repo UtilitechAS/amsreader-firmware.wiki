@@ -1,9 +1,9 @@
 ## Hardware from amsleser.no
 There are three models to choose from, Pow-U (universal M-BUS), Pow-K (kamstrup) and Pow-P1 (P1 port). Pow-U is designed to work with all M-BUS meters, while Pow-K have been designed to plug directly into the module port on Kamstrup meters. Pow-P1 is made to work with P1 meters that are used many places in Europe in later years.
 
-![Pow-U](https://github.com/gskjold/AmsToMqttBridge/raw/master/hardware/img/pow-u-universal.jpg)
+![Pow-U](https://github.com/UtilitechAS/amsreader-firmware/raw/master/hardware/img/pow-u-universal.jpg)
 
-![Pow-U](https://github.com/gskjold/AmsToMqttBridge/raw/master/hardware/img/pow-k-kamstrup.jpg)
+![Pow-U](https://github.com/UtilitechAS/amsreader-firmware/raw/master/hardware/img/pow-k-kamstrup.jpg)
 
 [Go to the shop here](https://amsleser.no/)
 
