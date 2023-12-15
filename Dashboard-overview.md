@@ -1,5 +1,5 @@
 ### Header 
-![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/main-header.png)
+![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/main-header.png)
 
 In the main header you will find the uptime, temperature, free memory and four indicators: ESP, HAN, WiFi and MQTT. These will change color depending on the state.
 
@@ -33,7 +33,7 @@ Lastly there are three buttons with icons for:
 
 
 ### Sensor displays
-![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/sensor-displays.png)
+![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/sensor-displays.png)
 
 Up to four graphical sensor displays which are updated in real time:
 - Consumption gauge shows the current wattage imported from the grid and the total accumulated kWh. The maximum limit of this gauge is defined by main fuse and distribution system in [Meter configuration](Meter-configuration)
@@ -44,30 +44,30 @@ Up to four graphical sensor displays which are updated in real time:
 There is also a text block showing reactive import and export.
 
 ### Real time calculation
-![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/real-time-calculation.png)
+![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/real-time-calculation.png)
 
 A real time update of consumption within the current hour, day and month as well is the highest consumption within an hour in the current month. If you have Thresholds configured in [Threshold configuration](Threshold-configuration) it will also show the threshold. If you have ESP32 and have [ENTSO-E API](Configure-EntsoE-API) configured, it will also show cost.
 
 ### Future energy price
-![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/future-energy-price.png)
+![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/future-energy-price.png)
 
 If you have ESP32 and [ENTSO-E API](Configure-EntsoE-API) is configured, a bar chart with price per kWh for the upcoming hours are displayed. The bars will disappear as each hour are passed and updated with new prices when they become available.
 
 ### Energy use last 24 hours
-![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/dayplot.png)
+![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/dayplot.png)
 
 Consumption within each hour of the last 24 hours. Hour 9 is usage between 9-10 and is calculated when the first accumulated value is received after 10. Latest hour is at the right side of the graph.
 
 Some meters only report accumulated values at the top of the hour. If the software misses one of these, then the next calculation will cover two hours and divide the total value between the two missing hours.
 
 ### Energy use last month
-![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/monthplot.png)
+![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/monthplot.png)
 
 Consumption within each day of the last month. Day 5 is usage from 00:00 to 23:59 that day and is calculated when the first accumulated value is received after midnight. Latest day is at the right side of the graph.
 
 Same as for daily graph, if a midnight value is missed, the next calculation will cover two days and be equally divided between the two.
 
 ### Temperature sensors
-![](https://github.com/gskjold/AmsToMqttBridge/raw/master/images/tempsensors.png)
+![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/tempsensors.png)
 
 If you have more than one [temperature sensor](Temperature-sensors), a bar chart with a bar for each sensor is shown. A configuration link opens a page where the user can configure name for each sensor as well as select which ones will be included in the average temperature shown in the status bar.
