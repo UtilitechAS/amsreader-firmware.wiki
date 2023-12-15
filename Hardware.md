@@ -1,9 +1,9 @@
 ## Hardware from amsleser.no
 There are three models to choose from, Pow-U (universal M-BUS), Pow-K (kamstrup) and Pow-P1 (P1 port). Pow-U is designed to work with all M-BUS meters, while Pow-K have been designed to plug directly into the module port on Kamstrup meters. Pow-P1 is made to work with P1 meters that are used many places in Europe in later years.
 
-![Pow-U](https://github.com/UtilitechAS/amsreader-firmware/raw/master/hardware/img/pow-u-universal.jpg)
+![Pow-U](https://github.com/UtilitechAS/amsreader-firmware/raw/main/hardware/img/pow-u-universal.jpg)
 
-![Pow-U](https://github.com/UtilitechAS/amsreader-firmware/raw/master/hardware/img/pow-k-kamstrup.jpg)
+![Pow-U](https://github.com/UtilitechAS/amsreader-firmware/raw/main/hardware/img/pow-u-universal.jpg)
 
 [Go to the shop here](https://amsleser.no/)
 
@@ -18,9 +18,9 @@ Composed from a ESP12E (or F) chip, this ESP8266 based board is designed specifi
 
 Building this project will require some skills in ordering and assembling electronic circuits as well as programming. No detailed instructions are available.
 
-![The HAN Reader Hardware](https://github.com/gskjold/AmsToMqttBridge/raw/master/hardware/v1/img/HanReaderInEnclosure.PNG)
+![The HAN Reader Hardware](https://github.com/UtilitechAS/amsreader-firmware/raw/main/hardware/v1/img/HanReaderInEnclosure.PNG)
 
-[View his design here](https://github.com/gskjold/AmsToMqttBridge/tree/master/hardware/v1)
+[View his design here](https://github.com/UtilitechAS/amsreader-firmware/raw/main/hardware/v1)
 
 ## Assembly of readily available modules
 You can also use a ESP based development board and combine this with a M-Bus module. Here are a few boards that have been tested, each one has a dedicated firmware file in the releases section. 
@@ -47,4 +47,4 @@ If you have a M-BUS meter, combine one of above board with an M-BUS module. Conn
 
 [TSS721 M-BUS module board](https://www.aliexpress.com/item/TSS721/32751482255.html)
 
-![FeatherMbus](https://github.com/gskjold/AmsToMqttBridge/raw/master/hardware/img/feather_3010-00_mbus_slave.jpg)
+![FeatherMbus](https://github.com/UtilitechAS/amsreader-firmware/raw/main/hardware/img/feather_3010-00_mbus_slave.jpg)
