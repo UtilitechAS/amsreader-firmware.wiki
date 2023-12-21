@@ -20,7 +20,8 @@
 | NES | G5 83335-X | RJ11/12 | 115200 | 8N1 | No | Open collector | Denmark | P1-DSMR v5.0.2 | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
 | Sagemcom | S211, T211 | RJ11/12 | 115200 | 8N1 | No | Open collector | Sweden | P1-DSMR v5.0.2 | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
 | Sagemcom | T210-D, S210 | RJ11/12 | 2400 | 8N1 | Country / Network operator dependent | M-bus 34/22V | Austria | HDLC/DLMS/COSEM |  | [Pow-U](https://www.amsleser.no/hjem/7-5-pow-u-universal.html) with RJ12 cable |
-| Sanxing | S34U18 | RJ11/12 | 115200 | 8N1 | No | Open collector | Sweden, Hungary (EON payload) | P1-DSMR v5.0.2 | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
+| Sanxing | S34U18 | RJ11/12 | 115200 | 8N1 | No | Open collector | Sweden, | P1-DSMR v5.0.2 | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
+| Sanxing | S34U18 | RJ11/12 | 115200 | 8N1 | No | Open collector | Hungary | EON payload | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
 > [!NOTE]
 > <span id="a1">Note 1</span>: Please notify us if other countries should be added to the table!
 >
