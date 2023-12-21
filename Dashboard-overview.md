@@ -10,6 +10,7 @@ In the main header you will find the uptime, temperature, free memory and four i
 * Will also show voltage if present
 
 #### HAN
+* Grey - Waiting for initialization
 * Green - Less than 15 sec since last received message
 * Yellow - Less than 30 sec since last received message
 * Red - More than 30 sec since last received message
@@ -20,6 +21,7 @@ In the main header you will find the uptime, temperature, free memory and four i
 * Red - RSSI lower than -95
 
 #### MQTT
+* Grey - Unconfigured
 * Green - Connected
 * Yellow - Not connected (reconnecting)
 * Red - Error reported
