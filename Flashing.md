@@ -1,39 +1,39 @@
 In the [Release section](https://github.com/UtilitechAS/amsreader-firmware/releases) of this repository, you will find precompiled binaries for ESP8266 and ESP32 boards.
 
+Use [esptool](https://github.com/espressif/esptool) for flashing. You can download the latest version here: [esptool releases](https://github.com/espressif/esptool/releases). If you are not familiar with this tool from earlier, the easiest is to download a binary suitable for your operating system. F.ex. download esptool-vX.Y.Z-win64.zip for Windows.
 
-
-Use [esptool.py](https://github.com/espressif/esptool) for flashing. The procedure differs for ESP8266 and ESP32. Substitute the command with appropriate COM port.
+The procedure differs for ESP8266 and ESP32. Substitute the command with appropriate COM port.
 
 ### ESP8266
-```esptool.py --chip esp8266 --port <port> --baud 115200 --before default_reset --after hard_reset write_flash 0x0 firmware.bin```
+```esptool --chip esp8266 --port <port> --baud 115200 --before default_reset --after hard_reset write_flash 0x0 firmware.bin```
 Substitute ```<port>``` with correct COM port your device is connected to. Ex /dev/ttyUSB0 for Linux or COM1 for Windows
 
 ### ESP32
 For ESP32 you will need four files to flash the device, you find them in the ZIP file you get from the [Release section](https://github.com/UtilitechAS/amsreader-firmware/releases) of this repository.
 
-```esptool.py --chip esp32 --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 bootloader.bin 0x8000 partitions.bin 0xe000 boot_app0.bin 0x10000 firmware.bin```
+```esptool --chip esp32 --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 bootloader.bin 0x8000 partitions.bin 0xe000 boot_app0.bin 0x10000 firmware.bin```
 
 When firmware is already installed and you use esptool to upgrade to a new version, a shorter command can be used to avoid config being overwritten
 
 Substitute ```<port>``` with correct COM port your device is connected to. Ex /dev/ttyUSB0 for Linux or COM1 for Windows
 
-```esptool.py --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x10000 firmware.bin```
+```esptool --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x10000 firmware.bin```
 
 ### ESP32-S2
 The S2 version of ESP32 has the same procedure as the original ESP32, but different files. Get them from the [Release section](https://github.com/UtilitechAS/amsreader-firmware/releases) of this repository.
 
-```esptool.py --chip esp32s2 --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 bootloader.bin 0x8000 partitions.bin 0xe000 boot_app0.bin 0x10000 firmware.bin```
+```esptool --chip esp32s2 --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x1000 bootloader.bin 0x8000 partitions.bin 0xe000 boot_app0.bin 0x10000 firmware.bin```
 
 When firmware is already installed and you use esptool to upgrade to a new version, a shorter command can be used to avoid config being overwritten
 
 Substitute ```<port>``` with correct COM port your device is connected to. Ex /dev/ttyUSB0 for Linux or COM1 for Windows
 
-```esptool.py --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x10000 firmware.bin```
+```esptool --port <port> --baud 460800 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x10000 firmware.bin```
 
 ### Erase flash
 If the device stops responding or unpredictable behaviour, a flash erase might be needed before flashing. Read more [here](https://docs.espressif.com/projects/esptool/en/latest/esp32/esptool/basic-commands.html#erase-flash-erase-flash-erase-region)
 
-```esptool.py --port <port> erase_flash```
+```esptool --port <port> erase_flash```
 
 
 ### No USB-TTL adapter? How to use Raspberry PI GPIO for flashing
