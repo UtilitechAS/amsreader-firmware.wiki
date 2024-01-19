@@ -19,7 +19,7 @@
 | Landis + Gyr | E450 S4, S5 | RJ11/12 | 2400 | 8N1 | Country / Network operator dependent | M-bus 34/22V | Austria: Netz Burgendland | Network operator specific (ASCII) |  | [Pow-U](https://www.amsleser.no/hjem/7-5-pow-u-universal.html) with RJ12 cable |
 | NES | G5 83335-X | RJ11/12 | 115200 | 8N1 | No | Open collector | Denmark | P1-DSMR v5.0.2 | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
 | Sagemcom | S211, T211 | RJ11/12 | 115200 | 8N1 | No | Open collector | Sweden | P1-DSMR v5.0.2 | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
-| Sagemcom | T210-D, S210 | RJ11/12 | 2400 | 8N1 | Country / Network operator dependent | M-bus 34/22V | Austria | HDLC/DLMS/COSEM |  | [Pow-U](https://www.amsleser.no/hjem/7-5-pow-u-universal.html) with RJ12 cable |
+| Sagemcom | T210-D, S210 | RJ11/12 | 2400 | 8N1 | Country / Network operator dependent | M-bus 34/22V (Is this wrong?)| Austria | HDLC/DLMS/COSEM |  | [Pow-U](https://www.amsleser.no/hjem/7-5-pow-u-universal.html) with RJ12 cable |
 | Sanxing | S34U18 | RJ11/12 | 115200 | 8N1 | No | Open collector | Sweden | P1-DSMR v5.0.2 | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
 | Sanxing | S34U18 | RJ11/12 | 115200 | 8N1 | No | Open collector | Hungary | EON payload | EN-IEC 62056-21 Mode D | [Pow-P1 with RJ12 cable](https://www.amsleser.no/hjem/10-1-pow-p1.html) |
 > [!NOTE]
