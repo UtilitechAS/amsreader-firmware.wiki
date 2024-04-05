@@ -221,7 +221,6 @@
         "q" : 0,         # Reactive power
         "f" : 0.00       # Power factor
     },
-    "i2e" : false,       # Indicator if L2 current is estimated
     "f" : 0.00,          # Power factor
     "v" : 0.00,          # ESP voltage
     "r" : 0,             # WiFi RSSI
