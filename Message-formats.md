@@ -199,17 +199,30 @@
     "ec" : 0.0,          # Accumulated export
     "ric" : 0.0,         # Accumulated reactive import
     "rec" : 0.0,         # Accumulated reactive export
-    "u1" : 0.0,          # L1 voltage
-    "u2" : 0.0,          # L2 voltate
-    "u3" : 0.0,          # L3 voltage
-    "i1" : 0.00,         # L1 current
-    "i2" : 0.00,         # L2 current
+    "l1" : {             # Phase 1
+        "u" : 0.00,      # Voltage
+        "i" : 0.00,      # Amperage
+        "p" : 0,         # Active Power
+        "q" : 0,         # Reactive power
+        "f" : 0.00       # Power factor
+    },
+    "l2" : {             # Phase 2
+        "u" : 0.00,      # Voltage
+        "i" : 0.00,      # Amperage
+        "p" : 0,         # Active Power
+        "q" : 0,         # Reactive power
+        "f" : 0.00,      # Power factor
+        "e" :%s          # Indicator if L2 current is present
+    },
+    "l3" : {             # Phase 3
+        "u" : 0.00,      # Voltage
+        "i" : 0.00,      # Amperage
+        "p" : 0,         # Active Power
+        "q" : 0,         # Reactive power
+        "f" : 0.00       # Power factor
+    },
     "i2e" : false,       # Indicator if L2 current is estimated
-    "i3" : 0.00,         # L3 current
     "f" : 0.00,          # Power factor
-    "f1" : 0.00,         # L1 power factor
-    "f2" : 0.00,         # L2 power factor
-    "f3" : 0.00,         # L3 power factor
     "v" : 0.00,          # ESP voltage
     "r" : 0,             # WiFi RSSI
     "t" : 0.0,           # Temperature
