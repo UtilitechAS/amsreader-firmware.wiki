@@ -13,6 +13,7 @@
   * [Firewall requirements](Firewall-requirements)
 * [MQTT configuration](MQTT-configuration)
   * [Home Assistant](How-to-add-to-Home-Assistant)
+* [Cloud](Cloud)
 * [Temperature sensors](Temperature-sensors)
 * [GPIO configuration](GPIO-configuration)
 * [Message formats](Message-formats)
