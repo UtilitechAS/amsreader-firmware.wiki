@@ -16,6 +16,8 @@ The following headers are automatically attached to the upgrade request and is a
 | x-ESP32-chip-size     | x-ESP8266-chip-size   | Total size of flash | Used to determine if new firmware will fit |
 | x-ESP32-sdk-version   | x-ESP8266-sdk-version | ESP SDK version of current firmware | |
 | x-ESP32-mode          | x-ESP8266-mode        | What mode was used to upgrade | |
+| x-AMS-board-type      | x-AMS-board-type      | Board type | |
+| x-AMS-meter-mfg       | x-AMS-meter-mfg       | Meter manufacturer | |
 
 All values above are kept to build statistics about firmware upgrades. Note that IP address is not linked to this information. 
 
