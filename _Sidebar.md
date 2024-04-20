@@ -4,6 +4,7 @@
 * [Dashboard overview](Dashboard-overview)
 * [General configuration](General-configuration)
   * [Price API description](Price-API-description)
+  * [Price configuration](Price-configuration)
 * [Meter configuration](Meter-configuration)
   * [Known hardware configurations](Known-hardware-configurations)
   * [Meter behaviour](Meter-behaviour)
