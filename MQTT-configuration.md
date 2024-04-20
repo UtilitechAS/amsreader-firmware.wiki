@@ -9,16 +9,19 @@ This firmware is using [256dpi/arduino-mqtt ](https://github.com/256dpi/arduino-
 * **Password** - If authentication is enabled on your MQTT server
 * **Client ID** - A alphanumeric identitifier for your device. This needs to be unique between all clients connect to the MQTT server
 * **Payload** - How to output the data, valid choices are:
-  * [JSON](#json-mode) - A JSON containing all data from the meter
   * [Raw (full)](#topics-in-raw-mode) - Raw values sent to separate topics, see list of all topic further down
   * [Raw (minimal)](#topics-in-raw-mode) - Same as full, but only send value if it has changed
   * [Domoticz](#domoticz) - Specialized format used by Domoticz home automation, additional configuration is required
   * [Home Assistant](#home-assistant) - Uses a different type of JSON data, but also sends information about sensors to HA for autodiscovery
+  * [JSON (classic)](#json-mode) - A JSON containing all data from the meter
+  * [JSON (multi topic)](#json-mode) - Same as classic, but where the different payloads are sent to separate topics
+  * [JSON (flat)](#json-mode) - Same as classic, but where all the values exists on a single JSON level
+  * [HEX dump](#hex-dump) - Dumps the raw HEX formatted data as received from the meter
 * **Publish topic** - The topic we will publish data to
   * Required field, no data will be sent if this is blank
   * If Raw payload is used, this is the root topic for all values
   * In case of Home Assistant payload, this still needs to be set, but DO NOT use "homeassistant" as value
-  * If you have multiple AMS readers sending to the same MQTT broker, the publish topic must be unique
+  * If you have multiple AMS readers sending to the same MQTT broker, the publish topic should be unique
 
 All SSL files should be uploaded in DER format, usually .pem or .crt file extension. All the files need to be uploaded for SSL to work.
 
