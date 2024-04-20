@@ -9,7 +9,7 @@
   * [Known hardware configurations](Known-hardware-configurations)
   * [Meter behaviour](Meter-behaviour)
   * [Threshold configuration](Threshold-configuration)
-* [Network ocnnection](Network-connection)
+* [Network connection](Network-connection)
 * [Network configuration](Network-configuration)
   * [Firewall requirements](Firewall-requirements)
 * [MQTT configuration](MQTT-configuration)
