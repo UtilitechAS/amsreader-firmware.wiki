@@ -12,7 +12,7 @@ This firmware is using [256dpi/arduino-mqtt ](https://github.com/256dpi/arduino-
   * [Raw (full)](#topics-in-raw-mode) - Raw values sent to separate topics, see list of all topic further down
   * [Raw (minimal)](#topics-in-raw-mode) - Same as full, but only send value if it has changed
   * [Domoticz](#domoticz) - Specialized format used by Domoticz home automation, additional configuration is required
-  * [Home Assistant](#home-assistant) - Uses a different type of JSON data, but also sends information about sensors to HA for autodiscovery
+  * [Home Assistant](#home-assistant) - Uses custom defined JSON data, but also sends information about sensors to HA for autodiscovery
   * [JSON (classic)](#json-mode) - A JSON containing all data from the meter
   * [JSON (multi topic)](#json-mode) - Same as classic, but where the different payloads are sent to separate topics
   * [JSON (flat)](#json-mode) - Same as classic, but where all the values exists on a single JSON level
