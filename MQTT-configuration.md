@@ -34,7 +34,7 @@ All SSL files should be uploaded in DER format, usually .pem or .crt file extens
 
 
 ### JSON mode
-Sends all data on single topic with different format. Depending on your meters data output, you can receive one or more of the following:
+Sends all data on single topic in classic mode, or separate topics in multi topic mode. Depending on your meters data output, you can receive one or more of the following:
 * [List 1](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#list-1) - Usually every 2.5s (Norway)
 * [List 2](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#list-2) - Usually every 10s (Norway)
 * [List 3](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#list-3) - Usually every hour (Norway)
