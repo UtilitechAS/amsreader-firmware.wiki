@@ -48,12 +48,12 @@ There is also a text block showing reactive import and export.
 ### Real time calculation
 ![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/real-time-calculation.png)
 
-A real time update of consumption within the current hour, day and month as well is the highest consumption within an hour in the current month. If you have Thresholds configured in [Threshold configuration](Threshold-configuration) it will also show the threshold. If you have ESP32 and have [ENTSO-E API](Configure-EntsoE-API) configured, it will also show cost.
+A real time update of consumption within the current hour, day and month as well is the highest consumption within an hour in the current month. If you have Thresholds configured in [Threshold configuration](Threshold-configuration) it will also show the threshold. If you have a price region configured and enabled price fetching, it will also show cost. See more about this in [General configuration](General-configuration)
 
 ### Future energy price
 ![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/future-energy-price.png)
 
-If you have ESP32 and [ENTSO-E API](Configure-EntsoE-API) is configured, a bar chart with price per kWh for the upcoming hours are displayed. The bars will disappear as each hour are passed and updated with new prices when they become available.
+If you have a price region configured and enabled price fetching, a bar chart with price per kWh for the upcoming hours are displayed. The bars will disappear as each hour are passed and updated with new prices when they become available.
 
 ### Energy use last 24 hours
 ![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/dayplot.png)
