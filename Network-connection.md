@@ -1,8 +1,15 @@
+* **Connection** - Type of network connection
+  * **Connect to Wi-Fi** - Connect the device to a existing wireless network
+  * **Standalone access point** - Creates a standalone access point for you to connect to. Useful for a location where you want to track power consuption, but where there is no network available
+  * **Ethernet** - Connect via wired network. This option is only available on devices equipped with the necessary hardware
 * **SSID** - The name of your wireless network
 * **Password** - The password to connect
 * **Power saving** - Power saving scheme for WiFi. Default will be good for most devices. If you have a BUS powered device, Minimum or even Maximum may be necessary for stable operation.
 * **Power** - Power output of the WiFi. Keep at highest number unless you know what you are doing. This can be tuned to lower power consumption even further or even to improve reception.
-* **Auto reboot on connection problem** - Keep this on if you would like the device to automatically reboot if it encounters network problems. This may interfere with data collection for graphs if the network is unavailable. Normally this can be left off.
+* **Allow 802.11b legacy rates** - Allows the device to use legacy data rates while connected to the Wi-Fi. This can consume extra power and also cause some level of connection instability, which is why this preferably is off.
+
+
+### Special notes on power consumption
 
 If you have a BUS powered device (ex. Pow-U), your WiFi settings and other devices on your WiFi may impact power consumption of your device. If the power consumption gets too high, your device may reboot randomly. A good rule for these type of devices is to have a dedicated IoT WiFi with a low amount of traffic and the following configuration:
 
