@@ -1,5 +1,6 @@
 * [Hardware](hardware)
 * [Flashing](flashing)
+  * [Via web GUI](Flashing-via-web-GUI)
 * [Initial setup](initial-setup)
 * [Dashboard overview](Dashboard-overview)
 * [General configuration](General-configuration)
