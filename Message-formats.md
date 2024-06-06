@@ -193,6 +193,7 @@
     "mf" : 0,            # Main fuse size
     "i" : 0,             # Active import
     "e" : 0,             # Active export
+    "w" : 0,             # Combined active import and export
     "ri" : 0,            # Reactive import
     "re" : 0,            # Reactive export
     "ic" : 0.0,          # Accumulated import
