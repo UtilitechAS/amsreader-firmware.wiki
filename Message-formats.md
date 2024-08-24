@@ -233,7 +233,8 @@
     "wm" : 0,            # WiFi status
     "mm" : 0,            # MQTT status
     "me" : 0,            # Last MQTT error
-    "p" : 0.00,          # Current hour price,
+    "p" : 0.00,          # Current import price
+    "px" : 0.00,         # Current export price
     "mt" : 0,            # Meter type
     "ds" : 0,            # Distribution system
     "ea" : {             # Energy accounting
