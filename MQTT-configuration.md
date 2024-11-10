@@ -22,6 +22,12 @@ This firmware is using [256dpi/arduino-mqtt ](https://github.com/256dpi/arduino-
   * If Raw payload is used, this is the root topic for all values
   * In case of Home Assistant payload, this still needs to be set, but DO NOT use "homeassistant" as value
   * If you have multiple AMS readers sending to the same MQTT broker, the publish topic should be unique
+* **Update method** - How often we should send data to MQTT
+  * Real time - Send all data in real time
+  * Interval - Only send data at given interval
+* **Interval** - If sending data at an interval, this configures the delay between the updates
+* **Timeout** - Controls the default timeout for all commands in milliseconds (default: 1000)
+* **Keep-alive** - Controls the keep alive interval in seconds (default: 60)
 
 All SSL files should be uploaded in DER format, usually .pem or .crt file extension. All the files need to be uploaded for SSL to work.
 
