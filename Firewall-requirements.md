@@ -6,3 +6,4 @@ The device can exist with no internet connection, but it depends on your configu
 | Price fetch with ENTSO-E API key | data.norges-bank.no | 443/tcp | HTTP/SSL |  application/xml |
 | Price fetch without ENTSO-E API key | hub.amsleser.no | 80/tcp | HTTP |  application/octet-stream |
 | NTP | _configuration dependent_ | 123/udp | NTP |
+| amsleser.cloud | cloud.amsleser.no | 7443/udp, 7443/tcp, 80/tcp | Proprietary or HTTP | Encrypted data |
