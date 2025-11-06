@@ -46,8 +46,9 @@ Sends all data on single topic in classic mode, or separate topics in multi topi
 * [List 2](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#list-2) - Usually every 10s (Norway)
 * [List 3](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#list-3) - Usually every hour (Norway)
 * [List 4](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#list-4) - Most likely every 10s (Denmark)
-* [System](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#system-data) - Every 10s
+* [System](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#system-data) - Every 60s
 * [Prices](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#prices) - On top of the hour when price of current hour changes, only if price API is enabled
+* [Firmware upgrade](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#firmware-upgrade) - Every 60s
 
 ### Topics in raw mode
 * {publish topic}/id - MAC address (retain flag)
