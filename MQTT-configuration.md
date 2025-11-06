@@ -22,7 +22,7 @@ This firmware is using [256dpi/arduino-mqtt ](https://github.com/256dpi/arduino-
   * If Raw payload is used, this is the root topic for all values
   * In case of Home Assistant payload, this still needs to be set, but DO NOT use "homeassistant" as value
   * If you have multiple AMS readers sending to the same MQTT broker, the publish topic should be unique
-* **Subscribe topic** - A topic to listen for commands on
+* **Subscribe topic** - A topic to listen for [commands](https://github.com/UtilitechAS/amsreader-firmware/wiki/MQTT-configuration#commands-that-can-be-sent-to-the-subscribe-topic)
   * Will be <publishtopic>/command if nothing is configured
 * **Update method** - How often we should send data to MQTT
   * Real time - Send all data in real time
