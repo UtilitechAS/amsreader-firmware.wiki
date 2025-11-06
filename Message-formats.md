@@ -185,7 +185,23 @@
 }
 ```
 
-## http://<ams_hostname>/data.json
+### Firmware upgrade
+```
+{
+    "installed_version": "v2.4.9",
+    "latest_version": "v2.4.10",
+    "title": "amsreader firmware",
+    "release_url": "https://github.com/UtilitechAS/amsreader-firmware/releases",
+    "release_summary": "New version v2.4.10 is available",
+    "update_percentage": null
+}
+```
+
+
+
+## HTTP API JSON
+
+### http://<ams_hostname>/data.json
 ```
 {
     "im" : 0,            # Maximum power consuption (calculated from fuse size)
@@ -264,7 +280,7 @@
 }
 ```
 
-## http://<ams_hostname>/energyprice.json
+### http://<ams_hostname>/energyprice.json
 ```
 {
     "currency": "NOK",   # The currency unit for the prices
@@ -308,7 +324,7 @@
 }
 ```
 
-## http://<ams_hostname>/dayplot.json
+### http://<ams_hostname>/dayplot.json
 ```
 {
     "i00": 4.91, # Import at UTC hour 0, CET hour 1, CEST hour 2
@@ -362,7 +378,7 @@
 }
 ```
 
-## http://<ams_hostname>/monthplot.json
+### http://<ams_hostname>/monthplot.json
 ```
 {
     "i01": 22.18, # Import for first day of the month (ex. 01.01.2023)
