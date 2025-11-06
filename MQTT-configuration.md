@@ -22,6 +22,8 @@ This firmware is using [256dpi/arduino-mqtt ](https://github.com/256dpi/arduino-
   * If Raw payload is used, this is the root topic for all values
   * In case of Home Assistant payload, this still needs to be set, but DO NOT use "homeassistant" as value
   * If you have multiple AMS readers sending to the same MQTT broker, the publish topic should be unique
+* **Subscribe topic** - A topic to listen for commands on
+  * Will be <publishtopic>/command if nothing is configured
 * **Update method** - How often we should send data to MQTT
   * Real time - Send all data in real time
   * Interval - Only send data at given interval
@@ -150,7 +152,7 @@ Here is a list of available sensors.
 * L1 power factor
 * L2 power factor
 * L3 power factor
-* Price (up to 36 sensors from current hour and into the future)
+* Price (All known upcoming prices, with individual sensors)
 * Minimum price ahead
 * Maximum price ahead
 * Cheapest 1hr period ahead
@@ -171,3 +173,10 @@ Here is a list of available sensors.
 * Current month produced
 * Current month income
 * Current month peak (1 through 5, depends on how many are configured on tariff settings)
+
+
+### Commands that can be sent to the subscribe topic
+
+- **fwupgrade** - Will trigger a firmware upgrade if a new version is available
+- **dayplot** - Returns a JSON containing [day plot data](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#httpams_hostnamedayplotjson)
+- **monthplot** - Returns a JSON containing [month plot data](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#httpams_hostnamemonthplotjson)
