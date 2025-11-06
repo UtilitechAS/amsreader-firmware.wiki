@@ -28,7 +28,7 @@ This firmware is using [256dpi/arduino-mqtt ](https://github.com/256dpi/arduino-
 * **Interval** - If sending data at an interval, this configures the delay between the updates
 * **Timeout** - Controls the default timeout for all commands in milliseconds (default: 1000)
 * **Keep-alive** - Controls the keep alive interval in seconds (default: 60)
-* **Auto-reboot** - Reboot if connection is lost more than this amount of minutes
+* **Auto-reboot** - Reboot if connection is lost more than this amount of minutes (default: 0, disabled)
 
 All SSL files should be uploaded in DER format, usually .pem or .crt file extension. All the files need to be uploaded for SSL to work.
 
