@@ -1,0 +1,5 @@
+* **Stable**: This will keep you on the best tested versions
+* **Early**: Will give you the latest version as soon as it comes out
+* **Release Candidate**: For those who want to test and confirm that new features are ready for the world
+* **Snapshot**: Receive the latest code as soon as it becomes available
+  * This channel is not yet operational
