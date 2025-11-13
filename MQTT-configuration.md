@@ -115,7 +115,7 @@ Enables Home-Assistant auto discovery, data is published as JSON that is tailore
 **NOTE** Auto discovery data is published to topic "homeassistant/sensor", **DO NOT** use this topic as **Publish topic**, please choose another topic (ex amsreader)
 
 Configuration options:
-- **Discovery topic prefix** - Option to replace "homeassistant" with your own topic (publish sensors to yourtopic/sensor/ instead of homeassistant/sensor)
+- **Discovery topic prefix** - Option to replace "homeassistant" with a custom topic if this have been changed in your HA config (publish sensors to yourtopic/sensor/ instead of homeassistant/sensor)
 - **Hostname for URL** - In case http://myhostname.local/ does not work for you, a custom hostname or IP can be configured here
 - **Name tag** - Appends a name tag at end of device name ("AMS reader (My name)") and in front of sensors ("[My name] sensor name")
 
