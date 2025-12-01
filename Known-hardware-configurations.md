@@ -1,4 +1,5 @@
-**This table is no longer maintained/updated. Please consult our [Selection guide](https://www.amsleser.no/index.php?fc=module&module=ams_selector&controller=display)**
+**IMPORTANT NOTE: This table is no longer maintained/updated! 
+Please consult our [Selection guide](https://www.amsleser.no/index.php?fc=module&module=ams_selector&controller=display)**
 
 > [!NOTE]
 > The table is too wide for the page. The rightmost columns can be seen by dragging the handle at the bottom of the table.
