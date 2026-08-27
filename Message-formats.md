@@ -160,22 +160,21 @@
 ```
 
 ### Prices
+Published every time the active price point changes, which is every hour at 60 minute price resolution and every 15 minutes at 15 minute resolution.
 ```
 {
     "id" : "B4:E6:2D:97:17:91",                  # WiFi MAC address
     "prices" : {
-        "0" : 0.0000,                            # Price for current hour
-        "1" : 0.0000,                            # Price one hour from now
-        "2" : 0.0000,                            # Price two hour from now
-        "3" : 0.0000,                            # Price three hour from now
-        "4" : 0.0000,                            # Price four hour from now
-        "5" : 0.0000,                            # Price five hour from now
-        "6" : 0.0000,                            # Price six hour from now
-        "7" : 0.0000,                            # Price seven hour from now
-        "8" : 0.0000,                            # Price eight hour from now
-        "9" : 0.0000,                            # Price nine hour from now
-        "10" : 0.0000,                           # Price ten hour from now
-        "11" : 0.0000,                           # Price eleven hour from now
+        "import" : [                             # Import prices, first element is the price point which is active right now
+            0.9795,                              # Price right now
+            0.9158,                              # Price for the next point
+            0.8637,                              # and so on...
+            null                                 # Price for this point is unknown
+        ],
+        "export" : [                             # Export prices, indexed the same way as import. Only present when export prices differ from import prices
+            0.7795,
+            0.7158
+        ],
         "min" : 0.0000,                          # Lowest known price ahead
         "max" : 0.0000,                          # Highest known price ahead
         "cheapest1hr" : "2022-01-01T00:00:00Z",  # Timestamp for cheapest hour
@@ -184,6 +183,14 @@
     }
 }
 ```
+
+The arrays are relative to the current time, the first element is always the price point which is active right now, and the last element is the last price point which is known. How much time each element covers depends on the price resolution. At 60 minute resolution the array holds at most 24 elements, or 48 once tomorrow's prices have been published. At 15 minute resolution the numbers are 96 and 192. The resolution itself is not part of this payload, use `importprice.json` from the HTTP API below if you need it.
+
+`export` is only included when the meter has reported export, and the price configuration gives export a different price than import. When it is not present, the import prices apply in both directions.
+
+`min`, `max` and the three `cheapest` timestamps are calculated per hour on import prices, also when the price resolution is 15 minutes.
+
+In JSON flat mode the arrays cannot be represented, so prices are still given per hour, relative to the current hour: `pr_0` for the current hour through `pr_37`, followed by `pr_min`, `pr_max`, `pr_cheapest1hr`, `pr_cheapest3hr` and `pr_cheapest6hr`. At 15 minute resolution the price for an hour is the average of the price points within that hour, and export prices are not available in this mode.
 
 ### Firmware upgrade
 ```
@@ -280,7 +287,41 @@
 }
 ```
 
+### http://<ams_hostname>/importprice.json
+### http://<ams_hostname>/exportprice.json
+Both endpoints return the same structure, the only difference is which direction the prices apply to.
+```
+{
+    "currency": "NOK",                   # The currency unit for the prices
+    "source": "EOE",                     # What source the prices was fetched from. (EOE = ENTSO-E, EDS = Energi Data Service, HKS = Hvakosterstrommen.no)
+    "resolution": 15,                    # Number of minutes each price point covers, either 15 or 60
+    "direction": "import",               # "import" for importprice.json, "export" for exportprice.json
+    "cursor": 73,                        # Index in the "prices" array of the price point which is active right now
+    "importExportPriceDifferent": false, # If false, exportprice.json returns the same values as importprice.json
+    "prices": [                          # All price points for today, and tomorrow when available
+        0.9795,                          # Price for the first point of today, starting at 00:00
+        0.9158,                          # Price for the second point, 00:15 at 15 minute resolution
+        0.8637,                          # and so on...
+        null                             # Price for this point is unknown
+    ]
+}
+```
+
+Note that the array is anchored to midnight, not to the current time. The first element is always the price point starting at 00:00 today, in the time zone the prices are published in (CE(S)T for ENTSO-E regions). Use `cursor` to find the price which is active right now, `prices[cursor+1]` for the next one, and so on.
+
+The number of elements depends on the resolution, and on whether tomorrow's prices have been published yet:
+
+| Resolution | Today only | Today and tomorrow |
+| --- | --- | --- |
+| 60 minutes | 24 | 48 |
+| 15 minutes | 96 | 192 |
+
+Price points which are not known are given as `null`. If no prices are available at all, the endpoint responds with `404 Not Found`.
+
 ### http://<ams_hostname>/energyprice.json
+This endpoint is deprecated and kept for backwards compatibility. Use `importprice.json` and `exportprice.json` described above instead, they support 15 minute resolution and are more compact.
+
+Prices are given per hour, relative to the current hour. At 15 minute resolution, the price given for an hour is the average of the price points within that hour.
 ```
 {
     "currency": "NOK",   # The currency unit for the prices

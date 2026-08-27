@@ -49,7 +49,7 @@ Sends all data on single topic in classic mode, or separate topics in multi topi
 * [List 3](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#list-3) - Usually every hour (Norway)
 * [List 4](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#list-4) - Most likely every 10s (Denmark)
 * [System](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#system-data) - Every 60s
-* [Prices](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#prices) - On top of the hour when price of current hour changes, only if price API is enabled
+* [Prices](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#prices) - Every time the active price point changes, only if price API is enabled. That is every hour at 60 minute price resolution, every 15 minutes at 15 minute resolution
 * [Firmware upgrade](https://github.com/UtilitechAS/amsreader-firmware/wiki/Message-formats#firmware-upgrade) - Every 60s
 
 ### Topics in raw mode
@@ -88,13 +88,19 @@ Sends all data on single topic in classic mode, or separate topics in multi topi
 * {publish topic}/realtime/export/hour
 * {publish topic}/realtime/export/day
 
-If ENTSO-E API is enabled, price data is also published. Only when price for current hour is changed on top of the hour:
-* {publish topic}/price/[0-34] - Price for current hour (0) and every known hour from now (1-34) (retain flag)
+If price fetching is enabled, price data is also published. Only when the active price point changes, which is every hour at 60 minute price resolution and every 15 minutes at 15 minute resolution:
+* {publish topic}/price/resolution - How many minutes each price point covers, 15 or 60 (retain flag)
+* {publish topic}/price/import/[0-n] - Import price for the price point which is active right now (0) and every known point ahead (1-n). Published with an empty payload when the price for that point is unknown (retain flag)
+* {publish topic}/price/export/[0-n] - Export price, indexed the same way as import. Only published when the meter has reported export and the price configuration gives export a different price than import (retain flag)
 * {publish topic}/price/min - The minimum known price within the next 24 hours (retain flag)
 * {publish topic}/price/max - The maximum known price within the next 24 hours (retain flag)
 * {publish topic}/price/cheapest/1hr - Timestamp when the cheapest 1hr period starts within the next 24 hours (retain flag)
 * {publish topic}/price/cheapest/3hr - Timestamp when the cheapest 3hr period starts within the next 24 hours (retain flag)
 * {publish topic}/price/cheapest/6hr - Timestamp when the cheapest 6hr period starts within the next 24 hours (retain flag)
+
+The number of price points published depends on the price resolution and on whether tomorrow's prices are available, so the highest index (n) varies through the day. The `min`, `max` and `cheapest` values are calculated per hour on import prices, also when the price resolution is 15 minutes.
+
+Note that `{publish topic}/price/import/[0-n]` replaced `{publish topic}/price/[0-34]` in version 2.5.0. The old topics are no longer published, but if you used them, any retained values will stay on your broker until you clear them.
 
 ### Domoticz
 Requires that a Domoticz MQTT-message-broker is setup. HOWTO: https://www.domoticz.com/wiki/MQTT.
@@ -152,7 +158,8 @@ Here is a list of available sensors.
 * L1 power factor
 * L2 power factor
 * L3 power factor
-* Price (All known upcoming prices, with individual sensors)
+* Import price (All known upcoming price points, with individual sensors). At 60 minute price resolution these are named "Current import price" and "Import price in NN hours", at 15 minute resolution "Import price in NNN minutes"
+* Export price (Same as above, but named "Current export price" and "Export price in ..."). Only created when the meter has reported export and the price configuration gives export a different price than import
 * Minimum price ahead
 * Maximum price ahead
 * Cheapest 1hr period ahead
