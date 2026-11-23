@@ -117,8 +117,6 @@ If price fetching is enabled or a fixed price is configured, price data is also 
 
 The number of price points published depends on the price resolution and on whether tomorrow's prices are available, so the highest index (n) varies through the day. The `min`, `max` and `cheapest` values are calculated per hour on import prices, also when the price resolution is 15 minutes.
 
-Note that `{publish topic}/price/import/[0-n]` replaced `{publish topic}/price/[0-34]` in version 2.5.0. The old topics are no longer published, but if you used them, any retained values will stay on your broker until you clear them.
-
 ### Domoticz
 Requires that a Domoticz MQTT-message-broker is setup. HOWTO: https://www.domoticz.com/wiki/MQTT.
 

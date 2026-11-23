@@ -62,7 +62,7 @@ Consumption within each hour of the last 24 hours. Hour 9 is usage between 9-10 
 
 Some meters only report accumulated values at the top of the hour. If the software misses one of these, then the next calculation will cover two hours and divide the total value between the two missing hours.
 
-Some meters occasionally repeat the previous hour's accumulated values. From v2.6.0 the device detects this, fills in that hour itself (from its own measurements, or by dividing the next value between the two hours) and does not publish the repeated counters over MQTT.
+Some meters occasionally repeat the previous hour's accumulated values. The device detects this, fills in that hour itself (from its own measurements, or by dividing the next value between the two hours) and does not publish the repeated counters over MQTT.
 
 ### Energy use last month
 ![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/monthplot.png)

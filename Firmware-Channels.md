@@ -4,4 +4,4 @@
 * **Snapshot**: Receive the latest code as soon as it becomes available
   * This channel is not yet operational
 
-The channel is selected on the Status page, which shows the choice once you have accepted data collection for one-click firmware upgrade. From v2.6.0 the selected channel is saved and kept after a restart. Earlier versions went back to Stable after a reboot, even though the selected channel was still shown.
+The channel is selected on the Status page, which shows the choice once you have accepted data collection for one-click firmware upgrade.
