@@ -2,6 +2,7 @@
 * **Time zone** - Your time zone
 * **Price region** - What region do you want prices from, [see a map](https://data.nordpoolgroup.com/map?deliveryDate=latest&currency=EUR&market=DayAhead&mapDataType=Price&resolution=60)
   * Some extra regions for Norway have been added in v2.3 that reflects prices where support from the government have been factored in
+  * From v2.6.0 the list contains the bidding zones ENTSO-E publishes day-ahead prices for, which adds several regions. If you used "Germany" or "Great Britain" before v2.6.0, select your region again: Germany is now "Germany / Luxembourg", and Great Britain is no longer available
 * **Currency** - What currency do you want to output prices in
 * **Configure price** - A way to customize the price for both import and export
 * **Enable price fetch from remote server** - Tick this to enable price fetching. If no ENTSO-E API key exists, it will contact a dedicated amsleser.no server to fetch prices. If a ENTSO-E API key is defined, prices will be fetched directly from them

@@ -11,5 +11,5 @@ Configuration:
   * TCP - Stateful connection, still pretty fast and ensures reliable delivery. We recommend this protocol
   * HTTP - Delivers via HTTP protocol. Use this if you are behind a restrictive firewall
 
-## Energy Speedometer
-If you have a [EnergySpeedometer](https://www.energyspeedometer.com/) you can tick this to send data to them. A QR code to scan in the app will appear. Please consult [EnergySpeedometer](https://www.energyspeedometer.com/) for any issues regarding this connection.
+## Flexpartner.Energy
+Previously called Energy Speedometer. Available on ESP32 based readers. Tick this to send data to Flexpartner.Energy. The device's MAC address and meter ID are shown together with a QR code to scan in their app. The meter ID is read from the meter, so the QR code only appears once the device has received data from the meter. Please consult Flexpartner.Energy for any issues regarding this connection.

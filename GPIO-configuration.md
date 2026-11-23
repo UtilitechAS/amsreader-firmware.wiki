@@ -17,8 +17,8 @@ Configuration of the pin where LED is connected. The LED is used to indicate whe
 - RGB - Color LED used to indicate received data, errors and AP mode. Set pin number and check "inv" is signal should be inverted
   - Green - Valid data received from meter
   - Yellow - AP mode
-  - Red - Error messages
-      - If no message received from AMS in 30 sec, blink once
+  - Red - Error messages, shown as slow blinks every few seconds so they are easy to count
+      - If no usable data from the meter in 30 sec (nothing received, or data that cannot be decrypted or decoded), blink once
       - If MQTT error, blink twice
       - If WiFi not connected, blink three times
 

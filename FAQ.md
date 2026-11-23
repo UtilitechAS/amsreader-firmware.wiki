@@ -13,5 +13,7 @@ A: Some development boards (f.ex. D1 mini and NodeMCU) has a voltage divider att
 Q: I have installed the firmware on a ESP32 board. Why is the voltage displayed in the GUI 0.00V ?
 
 A: Unlike ESP8266, ESP32 does not have internal voltage sensing. If you want to monitor the voltage on ESP32, you have to connect a voltage divider between GND and Vcc and input the divided voltage to a GPIO pin. Set up the pin and resistor values in the configuration in the GUI.
+***
+Q: AMS reports "Decryption failed and could not be verified, check encryption key" or "Unrecognized data received from meter"
 
-
+A: The meter is sending data and the wiring works, but the data cannot be read. For encrypted meters, check the encryption (and authentication) key in [Meter configuration](Meter-configuration). Otherwise check the serial settings in the same section.

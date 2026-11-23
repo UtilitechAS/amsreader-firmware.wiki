@@ -1,7 +1,7 @@
 ### Header 
 ![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/main-header.png)
 
-In the main header you will find the uptime, temperature, free memory and four indicators: ESP, HAN, WiFi and MQTT. These will change color depending on the state.
+In the main header you will find the uptime, temperature, free memory and four indicators: ESP, HAN, WiFi and Services. These will change color depending on the state.
 
 #### ESP
 * Green - Voltage is within recommended range (ESP32: 3.1 - 3.5, ESP8266: 2.8 - 3.5)
@@ -10,21 +10,21 @@ In the main header you will find the uptime, temperature, free memory and four i
 * Will also show voltage if present
 
 #### HAN
-* Grey - Waiting for initialization
+* Grey - Device is booting
 * Green - Less than 15 sec since last received message
-* Yellow - Less than 30 sec since last received message
-* Red - More than 30 sec since last received message
+* Yellow - Waiting for the first message after boot, or less than 30 sec since last received message
+* Red - More than 30 sec since last received message, or the data could not be read. The reason is shown next to the indicators, for example "Decryption failed and could not be verified, check encryption key"
 
 #### WiFi
 * Green - RSSI higher than -75
 * Yellow - RSSI higher than -95
 * Red - RSSI lower than -95
 
-#### MQTT
-* Grey - Unconfigured
-* Green - Connected
-* Yellow - Not connected (reconnecting)
-* Red - Error reported
+#### Services
+Shows the worst state of all active services: the meter (HAN), MQTT, price service, NTP and cloud connections. Click it to open the status page, where the Services tile lists each service with its state (OK, Connecting, Error or Disabled), details such as meter model, MQTT host, price region or NTP server, and any error message.
+* Green - All services OK
+* Yellow - At least one service is connecting or waiting
+* Red - At least one service reports an error
 
 Date and time. Will only show month, day and timestamp if the timestamp equals your browsers date. Turns red and shows full date if not.
 
@@ -61,6 +61,8 @@ If you have a price region configured and enabled price fetching, a bar chart wi
 Consumption within each hour of the last 24 hours. Hour 9 is usage between 9-10 and is calculated when the first accumulated value is received after 10. Latest hour is at the right side of the graph.
 
 Some meters only report accumulated values at the top of the hour. If the software misses one of these, then the next calculation will cover two hours and divide the total value between the two missing hours.
+
+Some meters occasionally repeat the previous hour's accumulated values. From v2.6.0 the device detects this, fills in that hour itself (from its own measurements, or by dividing the next value between the two hours) and does not publish the repeated counters over MQTT.
 
 ### Energy use last month
 ![](https://github.com/UtilitechAS/amsreader-firmware/raw/main/images/monthplot.png)

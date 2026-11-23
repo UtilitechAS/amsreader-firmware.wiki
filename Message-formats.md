@@ -9,7 +9,8 @@
     "vcc" : 0.000,
     "rssi": 0,
     "temp": 0.00,
-    "version": ""
+    "version": "",
+    "problem": 0     # 1 when there is a HAN error or no data from the meter
 }
 ```
 
@@ -32,7 +33,12 @@
         "t" : 0,     # Current active month threshold
         "x" : 0.00,  # Maximum usage for a single hour this month,
         "he" : 0.00, # Export this hour
-        "de" : 0.00  # Export total today
+        "de" : 0.00, # Export total today
+        "hl" : 0,    # Seconds left of the current hour
+        "hp" : 0.000,# Projected consumption this hour at current power (kWh)
+        "hb" : 0.00, # Hour budget for the capacity tariff (kWh)
+        "hh" : 0.00, # Headroom, power that can be added for the rest of the hour (kW, negative = reduce)
+        "hs" : "ok"  # Capacity status: ok, warning or alarm
     }
 }
 ```
@@ -68,7 +74,12 @@
         "t" : 0,     # Current active month threshold
         "x" : 0.00,  # Maximum usage for a single hour this month,
         "he" : 0.00, # Export this hour
-        "de" : 0.00  # Export total today
+        "de" : 0.00, # Export total today
+        "hl" : 0,    # Seconds left of the current hour
+        "hp" : 0.000,# Projected consumption this hour at current power (kWh)
+        "hb" : 0.00, # Hour budget for the capacity tariff (kWh)
+        "hh" : 0.00, # Headroom, power that can be added for the rest of the hour (kW, negative = reduce)
+        "hs" : "ok"  # Capacity status: ok, warning or alarm
     }
 }
 ```
@@ -98,7 +109,11 @@
         "U2" : 0.00, # L2 voltage
         "U3" : 0.00  # L3 voltage
         "tPI" : 0.0, # Accumulated active import
+        "tPIT1" : 0.0, # Accumulated active import, tariff 1
+        "tPIT2" : 0.0, # Accumulated active import, tariff 2
         "tPO" : 0.0, # Accumulated active export
+        "tPOT1" : 0.0, # Accumulated active export, tariff 1
+        "tPOT2" : 0.0, # Accumulated active export, tariff 2
         "tQI" : 0.0, # Accumulated reactive import
         "tQO" : 0.0, # Accumulated reactive export
         "rtc" : 0    # Meter timestamp
@@ -109,10 +124,17 @@
         "t" : 0,     # Current active month threshold
         "x" : 0.00,  # Maximum usage for a single hour this month,
         "he" : 0.00, # Export this hour
-        "de" : 0.00  # Export total today
+        "de" : 0.00, # Export total today
+        "hl" : 0,    # Seconds left of the current hour
+        "hp" : 0.000,# Projected consumption this hour at current power (kWh)
+        "hb" : 0.00, # Hour budget for the capacity tariff (kWh)
+        "hh" : 0.00, # Headroom, power that can be added for the rest of the hour (kW, negative = reduce)
+        "hs" : "ok"  # Capacity status: ok, warning or alarm
     }
 }
 ```
+
+Tariff counters are 0 if the meter does not report them. When the meter repeats the previous hour's accumulated values, that reading is sent as List 2. In JSON flat mode the realtime values are prefixed `rt_`.
 
 ### List 4
 ```
@@ -143,7 +165,11 @@
         "PF2" : 0.00,# Power factor phase 2
         "PF3" : 0.00,# Power factor phase 3
         "tPI" : 0.0, # Accumulated active import
+        "tPIT1" : 0.0, # Accumulated active import, tariff 1
+        "tPIT2" : 0.0, # Accumulated active import, tariff 2
         "tPO" : 0.0, # Accumulated active export
+        "tPOT1" : 0.0, # Accumulated active export, tariff 1
+        "tPOT2" : 0.0, # Accumulated active export, tariff 2
         "tQI" : 0.0, # Accumulated reactive import
         "tQO" : 0.0, # Accumulated reactive export
         "rtc" : 0    # Meter timestamp
@@ -154,13 +180,18 @@
         "t" : 0,     # Current active month threshold
         "x" : 0.00,  # Maximum usage for a single hour this month,
         "he" : 0.00, # Export this hour
-        "de" : 0.00  # Export total today
+        "de" : 0.00, # Export total today
+        "hl" : 0,    # Seconds left of the current hour
+        "hp" : 0.000,# Projected consumption this hour at current power (kWh)
+        "hb" : 0.00, # Hour budget for the capacity tariff (kWh)
+        "hh" : 0.00, # Headroom, power that can be added for the rest of the hour (kW, negative = reduce)
+        "hs" : "ok"  # Capacity status: ok, warning or alarm
     }
 }
 ```
 
 ### Prices
-Published every time the active price point changes, which is every hour at 60 minute price resolution and every 15 minutes at 15 minute resolution.
+Published every time the active price point changes, which is every hour at 60 minute price resolution and every 15 minutes at 15 minute resolution, and also at boot and when new prices have been fetched. Requires price fetching or a fixed price in [Price configuration](Price-configuration). Price points that depend on a dynamic price the device does not have are `null`, also in the middle of the array (for example when a fixed price covers only some hours).
 ```
 {
     "id" : "B4:E6:2D:97:17:91",                  # WiFi MAC address
@@ -204,6 +235,33 @@ In JSON flat mode the arrays cannot be represented, so prices are still given pe
 }
 ```
 
+### Services
+Published to {publish topic}/services with retain flag, when a service changes state and at least every 60s. Sent for all payload formats.
+```
+{
+    "services" : [
+        { "k" : "han", "s" : 1, "e" : 0, "d" : "" },  # One entry per active service
+        { "k" : "mqtt", "s" : 1, "e" : 0, "d" : "" }
+    ]
+}
+```
+* `k` - Service: `han` (meter), `mqtt`, `mqtt_c` (custom MQTT connector in custom builds), `mqtt_es` (Flexpartner.Energy), `price`, `ntp`, `cloud`, `zc` (ZmartCharge)
+* `s` - State: 0 disabled, 1 OK, 2 connecting or waiting, 3 error
+* `e` - Last error code
+* `d` - Detail, for example meter model, MQTT host, price region or NTP server
+
+### Events
+Published to {publish topic}/event without retain flag, when something happens. Sent for all payload formats.
+```
+{
+    "event_type" : "han_no_data",
+    "up" : 0,        # Uptime in seconds
+    "t" : 0,         # Timestamp in unixtime
+    "code" : 0       # Error code
+}
+```
+`event_type` is one of `han_no_data`, `han_undecodable`, `han_error`, `han_restored`, `price_error`, `price_ok` (all with `code`) or `hourly_data_substituted` (with `hour`, `day` and `fill`, which is `estimate` or `split`, instead of `code`). `hourly_data_substituted` is sent when the meter repeated the previous hour's accumulated values and the device filled in that hour itself.
+
 
 
 ## HTTP API JSON
@@ -221,6 +279,10 @@ In JSON flat mode the arrays cannot be represented, so prices are still given pe
     "re" : 0,            # Reactive export
     "ic" : 0.0,          # Accumulated import
     "ec" : 0.0,          # Accumulated export
+    "ict1" : 0.0,        # Accumulated import, tariff 1
+    "ict2" : 0.0,        # Accumulated import, tariff 2
+    "ect1" : 0.0,        # Accumulated export, tariff 1
+    "ect2" : 0.0,        # Accumulated export, tariff 2
     "ric" : 0.0,         # Accumulated reactive import
     "rec" : 0.0,         # Accumulated reactive export
     "l1" : {             # Phase 1
@@ -256,6 +318,7 @@ In JSON flat mode the arrays cannot be represented, so prices are still given pe
     "wm" : 0,            # WiFi status
     "mm" : 0,            # MQTT status
     "me" : 0,            # Last MQTT error
+    "sa" : 0,            # Worst state of all services (0 disabled, 1 OK, 2 connecting, 3 error)
     "p" : 0.00,          # Current import price
     "px" : 0.00,         # Current export price
     "mt" : 0,            # Meter type

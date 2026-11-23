@@ -7,6 +7,8 @@
 * **Main fuse** - Size of your main fuse. Together with distribution system, this is used to calculate the max limit for the graph.
 * **Production** - If you have solar power or other plant at home, add your peak kW capacity for the production graph.
 * **Meter is encrypted** - Tick this if your meter has encryption and requires you to enter a  **Encryption key** and **Authentication key**
+  * Both keys are 32 hexadecimal characters (16 bytes), as given by your grid company. A key of any other length is not saved and the previous key is kept. An empty field removes the key
+  * The authentication key may be left empty if your meter does not use one, but then a wrong encryption key cannot be confirmed and the device reports "Decryption failed and could not be verified, check encryption key"
 * **Multipliers** - If any of the values presented in user interface or via MQTT is off by a factor, change this setting to correct the values
 
 UART or GPIO pin for M-Bus is configured in the [GPIO section](GPIO-configuration) if you have a development board
