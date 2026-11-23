@@ -12,4 +12,4 @@ Configuration:
   * HTTP - Delivers via HTTP protocol. Use this if you are behind a restrictive firewall
 
 ## Flexpartner.Energy
-Available on ESP32 based readers. Tick this to send data to Flexpartner.Energy. The device's MAC address and meter ID are shown together with a QR code to scan in their app. The meter ID is read from the meter, so the QR code only appears once the device has received data from the meter. Please consult Flexpartner.Energy for any issues regarding this connection.
+Available on ESP32 based readers. Tick this to send data to [Flexpartner.Energy](https://www.flexpartner.energy/). The device's MAC address and meter ID are shown together with a QR code to scan in their app. The meter ID is read from the meter, so the QR code only appears once the device has received data from the meter. Please consult Flexpartner.Energy for any issues regarding this connection.
