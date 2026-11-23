@@ -1,24 +1,23 @@
-When upgrading your device, relevant information to determine what firmware your device should get will be sent to a centralized server. The information is also kept for statistical purposes.
+To find out which firmware your device should get, the device sends some information about itself to the firmware server at hub.amsleser.no. The information is also kept for statistical purposes.
 
-We utilize espressif arduino built-in HTTP OTA upgrade code. The relevant code can be found here: [ESP32 HTTPUpdate](https://github.com/espressif/arduino-esp32/blob/93a7f4e0db2c189836f85c0a75a7fcd8fad838cd/libraries/HTTPUpdate/src/HTTPUpdate.cpp#L183) and [ESP8266 HTTPUpdate](https://github.com/esp8266/Arduino/blob/80bf71662551fb5e6579713dc15e541ac48ccf98/libraries/ESP8266httpUpdate/src/ESP8266httpUpdate.cpp#L150)
+The device asks the server for the next available version in the selected [firmware channel](Firmware-Channels) about 20 seconds after boot and then once a day (`/hub/firmware/<chip>/<channel>/next`). When an upgrade starts, it asks for the details of the version to install (`.../<version>/details`) and then downloads the firmware in parts (`.../<version>/chunk`). The firmware updater is part of this firmware; the relevant code is in [AmsFirmwareUpdater.cpp](https://github.com/UtilitechAS/amsreader-firmware/blob/main/src/AmsFirmwareUpdater.cpp).
 
-The following headers are automatically attached to the upgrade request and is also kept for statistics:
+The following headers are attached to these requests:
 
-| ESP32 header | ESP8266 Header | Description | Purpose |
+| Header | Sent with | Description | Purpose |
 |---|---|---|---|
-| x-ESP32-STA-MAC       | x-ESP8266-STA-MAC     | MAC address of WiFi modem | Used to identify the device |
-| x-ESP32-AP-MAC        | x-ESP8266-AP-MAC      | AP MAC address, if different from STA | |
-| x-ESP32-version       | x-ESP8266-version     | Current version of your firmware | Used to determine next safe version |
-| x-ESP32-free-space    | x-ESP8266-free-space  | Free space on flash | Used to determine if new firmware will fit |
-| x-ESP32-sketch-size   | x-ESP8266-sketch-size | Size of the current firmware | Used to determine if new firmware will fit |
-| x-ESP32-sketch-md5    | x-ESP8266-sketch-md5  | MD5 checksum of current firmware | Used to determine if current firmware is intact |
-| x-ESP32-sketch-sha256 |                       | SHA256 checksum of current firmware | Used to determine if current firmware is intact |
-| x-ESP32-chip-size     | x-ESP8266-chip-size   | Total size of flash | Used to determine if new firmware will fit |
-| x-ESP32-sdk-version   | x-ESP8266-sdk-version | ESP SDK version of current firmware | |
-| x-ESP32-mode          | x-ESP8266-mode        | What mode was used to upgrade | |
-| x-AMS-board-type      | x-AMS-board-type      | Board type | |
-| x-AMS-meter-mfg       | x-AMS-meter-mfg       | Meter manufacturer | |
-| x-AMS-meter-model     | x-AMS-meter-model     | Meter model | |
+| x-AMS-version | next, details, chunk | Current version of your firmware | Used to determine next safe version |
+| x-AMS-STA-MAC | next, details | MAC address of WiFi modem | Used to identify the device |
+| x-AMS-AP-MAC | next, details | Access point MAC address | |
+| x-AMS-chip-size | next, details | Total size of flash | Used to determine if new firmware will fit |
+| x-AMS-board-type | next, details | Board type | |
+| x-AMS-meter-mfg | next, details | Meter manufacturer, when known | |
+| x-AMS-meter-model | next, details | Meter model, when known | |
+| x-AMS-free-space | details | Free space on flash | Used to determine if new firmware will fit |
+| x-AMS-sketch-size | details | Size of the current firmware | Used to determine if new firmware will fit |
+| x-AMS-sketch-md5 | details | MD5 checksum of current firmware | Used to determine if current firmware is intact |
+| x-AMS-sdk-version | details | ESP SDK version of current firmware | |
+| x-AMS-mode | details | What mode was used to upgrade | |
 
 All values above are kept to build statistics about firmware upgrades. Note that IP address is not linked to this information. 
 

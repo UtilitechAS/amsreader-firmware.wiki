@@ -5,7 +5,7 @@
   * From v2.6.0 the list contains the bidding zones ENTSO-E publishes day-ahead prices for, which adds several regions. If you used "Germany" or "Great Britain" before v2.6.0, select your region again: Germany is now "Germany / Luxembourg", and Great Britain is no longer available
 * **Currency** - What currency do you want to output prices in
 * **Configure price** - A way to customize the price for both import and export
-* **Enable price fetch from remote server** - Tick this to enable price fetching. If no ENTSO-E API key exists, it will contact a dedicated amsleser.no server to fetch prices. If a ENTSO-E API key is defined, prices will be fetched directly from them
+* **Enable price fetch from remote server** - Tick this to enable price fetching. Prices are fetched from a dedicated amsleser.no server. Fetching directly from ENTSO-E with your own API key is currently disabled (see [issue #1030](https://github.com/UtilitechAS/amsreader-firmware/issues/1030))
 * **ENTSO-E API key** - Optional; if you would like to fetch prices directly from our source, [read documentation how to aquire](https://transparency.entsoe.eu/content/static_content/Static%20content/web%20api/Guide.html#_authentication_and_authorisation)
 * **Security** - Level of security used for the user interface. Together with **Username** and **Password**, this will enable authentication
   * Only configuration - Only apply security to configuration section
